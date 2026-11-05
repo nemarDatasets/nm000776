@@ -1,0 +1,57 @@
+# fNIRS Dataset of Gait-Related Ankle Activity across Healthy and Drop Foot Patients
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+A functional near-infrared spectroscopy (fNIRS) dataset of ankle-related motor activity recorded from the primary motor cortex (M1) during three gait-cycle states: rest, dorsiflexion, and plantar flexion. The dataset includes 27 participants across two cohorts: healthy controls (n=20; 10 male/10 [...]
+
+## Source
+
+- Repository: figshare (figshare:31406649)
+- Dataset DOI: https://doi.org/10.6084/m9.figshare.31406649.v1
+- URL: https://figshare.com/articles/dataset/_b_fNIRS_Dataset_of_Gait-Related_Ankle_Activity_across_Healthy_and_Drop_Foot_Patients_b_/31406649
+- Creators (repository metadata): Naqash Ahmad; Hammad Nazeer; Noman Naseer; Jamila Akhter
+- Publication year: 2026
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+- Associated paper: doi:10.3389/fnrgo.2026.1726286 (Offline and simulated-online fNIRS decoding of ankle movements for prospective exo-ankle control: a pilot study in healthy adults and ankle-impaired patients) [paper link (confirmed, reverse;title)]
+
+## Contents of this copy
+
+- Recordings converted: 27 of 27 selected (snirf files in the release); subjects: 27; total duration: 1.61 h.
+- fNIRS recording files found by the census, by format: {'snirf': 27}. Only the snirf files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'m': 3, 'csv': 2}. They stay available from the source repository.
+- The two cohorts reuse the labels sub-1..; this copy prefixes them H (healthy) and P (patients). The sourcedata/ SNIRF copies in each zip are the same recordings and are not converted twice.
+- Tasks (BIDS task labels): Motor.
+- Device (census): NIRx.
+- Wavelengths (census, nm): 760; 850.
+- Signal type: channels.tsv type/units/status of 27 runs are those stated by the source BIDS channels.tsv (the SNIRF dataType is kept as exported by the authors).
+
+## Participants
+
+- participants.tsv lists the 27 converted subjects. Columns sex, age come from the source participants.tsv or the recording file headers (27 subjects).
+- Paper text on participants (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "This group included four male and three female subjects with an average age of 61 ± 12 years (see Table 1 for detailed demographics)."
+- Paper text on mean age (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "The average age of the participants was 23 ± 3 years."
+- Paper text on sex split (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "The healthy control group (n = 20) consisted of individuals including 10 male and 10 female individuals."
+- Census value, age range: 20.0-76.0 years (source: BIDS participants.tsv).
+- Census value, population: clinical: ankle mobility impairments (source: metadata text).
+
+## Conversion
+
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 27 of 27 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+
+## Optode positions
+
+- Positions stored in the source files were kept as they are (dimensions seen: [3]); coordsystem.json carries the coordinate system stated by the source BIDS coordsystem.json.
+- Census position class: (a) MNI / template 3D.
+
+## Events
+
+- 238 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- For 27 runs the source BIDS events.tsv was copied as is (it is the curated event list).
+- Condition labels found by the census (in the release files; not necessarily in events.tsv): 1; 0.
+

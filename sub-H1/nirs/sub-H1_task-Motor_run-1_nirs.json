@@ -1,0 +1,11 @@
+{
+  "TaskName": "Motor",
+  "SamplingFrequency": 10.1725,
+  "NIRSChannelCount": 0,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 190.317,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx Medizintechnik GmbH",
+  "MiscChannelCount": 40
+}
