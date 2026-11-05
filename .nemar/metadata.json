@@ -1,9 +1,57 @@
 {
   "version": "2.0",
   "pipeline_stage": "enriched",
+  "title": "fNIRS during ankle movements in healthy adults and drop-foot patients (Ahmad et al. 2026)",
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of ankle-related motor activity recorded over primary motor cortex (M1) during rest, dorsiflexion, and plantar flexion, which are gait-cycle states. It includes 27 participants from two cohorts: 20 healthy controls and 7 patients with ankle mobility impairments (drop foot). The recordings are provided in BIDS-NIRS format (SNIRF) and support offline and simulated-online decoding of ankle movements for exo-ankle control. This BIDS-NIRS conversion derives from the public figshare release by Naqash Ahmad, Hammad Nazeer, Noman Naseer and Jamila Akhter (doi:10.6084/m9.figshare.31406649.v1), released under CC-BY-4.0. Please cite the original release and the associated paper (doi:10.3389/fnrgo.2026.1726286).",
+  "methods_description": "fNIRS was recorded with a NIRx system at wavelengths of 760 and 850 nm over M1 while participants performed a motor task with rest, dorsiflexion, and plantar flexion conditions. The data were converted to BIDS 1.10 (SNIRF) without filtering, resampling, or rescaling of the signals.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Enter author names here": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "ankle movement"
+    },
+    {
+      "term": "drop foot"
+    },
+    {
+      "term": "Foot Drop",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "exoskeleton"
+    },
+    {
+      "term": "dorsiflexion"
+    },
+    {
+      "term": "plantar flexion"
+    },
+    {
+      "term": "gait"
+    },
+    {
+      "term": "motor decoding"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.31406649.v1",
@@ -13,7 +61,7 @@
     {
       "identifier": "10.3389/fnrgo.2026.1726286",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000776",
@@ -26,62 +74,26 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "fNIRS Dataset of Gait-Related Ankle Activity across Healthy and Drop Foot Patients",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "32.98 MB (28 files)"
+    "61.97 MB (34 files)"
   ],
   "formats": [
     ".json",
+    ".m",
+    ".md",
+    ".pdf",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt",
+    ".zip"
   ],
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of ankle-related motor activity recorded over the primary motor cortex (M1) during three gait-cycle states: rest, dorsiflexion, and plantar flexion. It includes 27 participants from two cohorts, healthy controls (n=20) and patients with ankle mobility impairments such as drop foot. The recordings were collected with a NIRx system at 760 and 850 nm and are provided in BIDS-NIRS format (SNIRF).",
-  "methods_description": "fNIRS recordings were acquired with a NIRx device at wavelengths of 760 and 850 nm over M1 while participants performed a motor task of rest, dorsiflexion and plantar flexion. Data are stored as SNIRF files with optode positions in a template (MNI) coordinate system, and 238 events are recorded across all runs.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "drop foot"
-    },
-    {
-      "term": "foot drop"
-    },
-    {
-      "term": "ankle movement"
-    },
-    {
-      "term": "dorsiflexion"
-    },
-    {
-      "term": "plantar flexion"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "exoskeleton"
-    },
-    {
-      "term": "Motor Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
-    },
-    {
-      "term": "Gait",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
-    }
-  ],
-  "source_hash": "0b4ab887caa317bdb96af98a730f00e196a484aab6b6a114b16d074eb6f23364"
+  "source_hash": "21109359739ccb36fa68d19fdf4935818d74ac85b6d7c4eefeddc77622e26504"
 }
