@@ -1,0 +1,99 @@
+{
+ "id": "figshare_31406649",
+ "qc_version": "qc-1",
+ "n_recordings": 27,
+ "n_read": 27,
+ "channels_per_recording": {
+  "40": 27
+ },
+ "n_subjects": 27,
+ "recordings_per_subject": {
+  "1": 27
+ },
+ "channels_per_subject_max": {
+  "40": 27
+ },
+ "sources_used": {
+  "8": 27
+ },
+ "detectors_used": {
+  "8": 27
+ },
+ "sd_pairs": {
+  "20": 27
+ },
+ "wavelengths": {
+  "760,850": 27
+ },
+ "channel_types_total": {
+  "raw": 1080
+ },
+ "channel_type_sets": {
+  "raw:40": 27
+ },
+ "short_pairs": {
+  "0": 27
+ },
+ "short_how": {
+  "3D distance < 15 mm": 27
+ },
+ "layout_signatures": 1,
+ "layout_main_share": 1.0,
+ "outlier_recordings": [
+  {
+   "file": "sub-H11/nirs/sub-H11_task-Motor_run-11_nirs.snirf",
+   "subject": "H11",
+   "why": [
+    "low SCI (z=-7.43)"
+   ]
+  },
+  {
+   "file": "sub-H12/nirs/sub-H12_task-Motor_run-12_nirs.snirf",
+   "subject": "H12",
+   "why": [
+    "low SCI (z=-5.15)"
+   ]
+  },
+  {
+   "file": "sub-H9/nirs/sub-H9_task-Motor_run-9_nirs.snirf",
+   "subject": "H9",
+   "why": [
+    "low SCI (z=-8.67)"
+   ]
+  }
+ ],
+ "n_outlier_recordings": 3,
+ "outlier_subjects": [
+  {
+   "subject": "H11",
+   "z_sci": -7.43,
+   "z_cardiac": -1.8
+  },
+  {
+   "subject": "H12",
+   "z_sci": -5.15,
+   "z_cardiac": -1.66
+  },
+  {
+   "subject": "H9",
+   "z_sci": -8.67,
+   "z_cardiac": -1.75
+  }
+ ],
+ "channel_stats_overall": {
+  "n_channels_total": 1080,
+  "pct_channels_flat_gt50": 0.0,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 0.0,
+  "sci_median_of_recordings": 0.971402,
+  "cardiac_frac_median_of_recordings": 0.264465,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [],
+ "layout_verdict": "CONSISTENT",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}

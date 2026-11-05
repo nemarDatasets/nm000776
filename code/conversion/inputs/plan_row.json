@@ -1,0 +1,18 @@
+{
+ "id": "figshare_31406649",
+ "cid": "figshare:31406649",
+ "decision": "convert",
+ "reason": "",
+ "family": "snirf",
+ "fam_order": "1",
+ "hours": "1.61",
+ "participants": "20",
+ "format": "snirf",
+ "device": "NIRx",
+ "licence": "CC-BY-4.0",
+ "size_gb": "0.03",
+ "n_files": "5",
+ "bids_compliant": "partial",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/figshare/31406649",
+ "title": "fNIRS Dataset of Gait-Related Ankle Activity across Healthy and Drop Foot Patients"
+}

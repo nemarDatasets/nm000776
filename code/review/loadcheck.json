@@ -1,0 +1,762 @@
+{
+ "id": "figshare_31406649",
+ "n_files": 27,
+ "checked": 27,
+ "files": [
+  {
+   "file": "sub-H1/nirs/sub-H1_task-Motor_run-1_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666666,
+   "n_times": 1936,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 15,
+   "annotations": 15,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00628959
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-H10/nirs/sub-H10_task-Motor_run-10_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 1852,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 15,
+   "annotations": 15,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.015150805
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-H11/nirs/sub-H11_task-Motor_run-11_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 1856,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 15,
+   "annotations": 15,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.017674904999999998
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-H12/nirs/sub-H12_task-Motor_run-12_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 1877,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 15,
+   "annotations": 15,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.018767529999999998
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-H13/nirs/sub-H13_task-Motor_run-13_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 1857,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 15,
+   "annotations": 15,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.032648435
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-H14/nirs/sub-H14_task-Motor_run-14_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 1863,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 15,
+   "annotations": 15,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03529057
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-H15/nirs/sub-H15_task-Motor_run-15_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666666,
+   "n_times": 1825,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 14,
+   "annotations": 14,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.036072015
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-H16/nirs/sub-H16_task-Motor_run-16_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 1856,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 15,
+   "annotations": 15,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0380286
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-H17/nirs/sub-H17_task-Motor_run-17_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 1866,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 15,
+   "annotations": 15,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.008043000000000002
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-H18/nirs/sub-H18_task-Motor_run-18_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666666,
+   "n_times": 1867,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 15,
+   "annotations": 15,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.008761894999999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-H19/nirs/sub-H19_task-Motor_run-19_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 1861,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 15,
+   "annotations": 15,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.008930675
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-H2/nirs/sub-H2_task-Motor_run-2_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-H2_task-Motor_run-2.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1"
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 1871,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.025738704999999997
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-H20/nirs/sub-H20_task-Motor_run-20_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 1869,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 15,
+   "annotations": 15,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.009082775000000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-H3/nirs/sub-H3_task-Motor_run-3_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-H3_task-Motor_run-3.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1"
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666666,
+   "n_times": 1806,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0206014
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-H4/nirs/sub-H4_task-Motor_run-4_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-H4_task-Motor_run-4.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1"
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 1863,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.078141455
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-H5/nirs/sub-H5_task-Motor_run-5_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-H5_task-Motor_run-5.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1"
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 1852,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0026942299999999997
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-H6/nirs/sub-H6_task-Motor_run-6_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-H6_task-Motor_run-6.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1"
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 1859,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0511654
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-H7/nirs/sub-H7_task-Motor_run-7_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-H7_task-Motor_run-7.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1"
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 1862,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00543262
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-H8/nirs/sub-H8_task-Motor_run-8_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-H8_task-Motor_run-8.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1"
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666666,
+   "n_times": 1907,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.029647315
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-H9/nirs/sub-H9_task-Motor_run-9_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666666,
+   "n_times": 1899,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 15,
+   "annotations": 15,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.014921374999999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-P1/nirs/sub-P1_task-Motor_run-1_nirs.snirf",
+   "warnings": [],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 3744,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.018206335
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-P2/nirs/sub-P2_task-Motor_run-2_nirs.snirf",
+   "warnings": [],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666666,
+   "n_times": 3727,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 7,
+   "annotations": 7,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.40632428499999995
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-P3/nirs/sub-P3_task-Motor_run-3_nirs.snirf",
+   "warnings": [],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 3722,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 7,
+   "annotations": 7,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.37278539499999996
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-P4/nirs/sub-P4_task-Motor_run-4_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-P4_task-Motor_run-4.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1"
+   ],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 2573,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.33378458499999997
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-P5/nirs/sub-P5_task-Motor_run-5_nirs.snirf",
+   "warnings": [],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666666,
+   "n_times": 2557,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 7,
+   "annotations": 7,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.29823462
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-P6/nirs/sub-P6_task-Motor_run-6_nirs.snirf",
+   "warnings": [],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666666,
+   "n_times": 2534,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 8,
+   "annotations": 8,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.28932746499999995
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-P7/nirs/sub-P7_task-Motor_run-7_nirs.snirf",
+   "warnings": [],
+   "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 2807,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 7,
+   "annotations": 7,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.01752687
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 1080
+ },
+ "sfreqs": [
+  10.172526041666666,
+  10.172526041666668
+ ],
+ "annotations_total": 238,
+ "verdict": "LOAD_OK",
+ "seconds": 13.9
+}

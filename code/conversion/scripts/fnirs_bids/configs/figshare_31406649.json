@@ -1,0 +1,10 @@
+{
+ "exclude_regex": "/sourcedata/",
+ "subject_prefix_map": {
+  "^Healthy Participants": "H",
+  "^Patient Participants": "P"
+ },
+ "subjects_expected": 27,
+ "subjects_evidence": "20 healthy (Healthy Participants.zip sub-1..20) and 7 patients (Patient Participants.zip sub-1..7); census participants 27",
+ "not_converted_note": "The two cohorts reuse the labels sub-1..; this copy prefixes them H (healthy) and P (patients). The sourcedata/ SNIRF copies in each zip are the same recordings and are not converted twice."
+}

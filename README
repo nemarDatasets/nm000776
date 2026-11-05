@@ -1,4 +1,4 @@
-# fNIRS Dataset of Gait-Related Ankle Activity across Healthy and Drop Foot Patients
+# fNIRS during ankle movements in healthy adults and drop-foot patients (Ahmad et al. 2026)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -55,3 +55,10 @@ A functional near-infrared spectroscopy (fNIRS) dataset of ankle-related motor a
 - For 27 runs the source BIDS events.tsv was copied as is (it is the curated event list).
 - Condition labels found by the census (in the release files; not necessarily in events.tsv): 1; 0.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/figshare_31406649/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 3 outlier recordings.
+- sourcedata/paper/10.3389_fnrgo.2026.1726286.pdf: open-access PDF of the paper (CC-BY).

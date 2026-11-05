@@ -1,0 +1,1588 @@
+{
+ "cid": "figshare:31406649",
+ "code": "census-2026-11-04c",
+ "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/figshare/31406649",
+ "time": "2026-11-04T13:52:41Z",
+ "recordings": [
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1936,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "f3853efc3fa8d1d9",
+   "duration_s": 190.31703121159993,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "0",
+    "1"
+   ],
+   "n_events": 15,
+   "path": "Healthy Participants.zip!Healthy Participants/sourcedata/Sub 01.snirf",
+   "size": 686164
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1871,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "21ca8d8a54591972",
+   "duration_s": 183.92725485377244,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Healthy Participants.zip!Healthy Participants/sourcedata/Sub 02.snirf",
+   "size": 712749
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1806,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "e3bff5e4f05aeba3",
+   "duration_s": 177.53747849594495,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Healthy Participants.zip!Healthy Participants/sourcedata/Sub 03.snirf",
+   "size": 682387
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1863,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "b7fc39a22b729780",
+   "duration_s": 183.14082084050136,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Healthy Participants.zip!Healthy Participants/sourcedata/Sub 04.snirf",
+   "size": 695111
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1852,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "f8fe89377de4bdb3",
+   "duration_s": 182.05947407225364,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Healthy Participants.zip!Healthy Participants/sourcedata/Sub 05.snirf",
+   "size": 639075
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1859,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "e78c068377cddf0d",
+   "duration_s": 182.74760383386584,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Healthy Participants.zip!Healthy Participants/sourcedata/Sub 06.snirf",
+   "size": 697190
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1862,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "ac1f8466d6ff3882",
+   "duration_s": 183.0425165888425,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Healthy Participants.zip!Healthy Participants/sourcedata/Sub 07.snirf",
+   "size": 677738
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1907,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "c5ad50f9b2ce539a",
+   "duration_s": 187.46620791349227,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Healthy Participants.zip!Healthy Participants/sourcedata/Sub 08.snirf",
+   "size": 707455
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1899,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "009f775e32afbbd7",
+   "duration_s": 186.6797739002212,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "0",
+    "1"
+   ],
+   "n_events": 15,
+   "path": "Healthy Participants.zip!Healthy Participants/sourcedata/Sub 09.snirf",
+   "size": 703940
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1852,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "c70a24e09fd90583",
+   "duration_s": 182.05947407225364,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "0",
+    "1"
+   ],
+   "n_events": 15,
+   "path": "Healthy Participants.zip!Healthy Participants/sourcedata/Sub 10.snirf",
+   "size": 697153
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1856,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "ea7b339e7ca4db77",
+   "duration_s": 182.45269107888916,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "0",
+    "1"
+   ],
+   "n_events": 15,
+   "path": "Healthy Participants.zip!Healthy Participants/sourcedata/Sub 11.snirf",
+   "size": 694594
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1877,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "b4cb3feedad4aac4",
+   "duration_s": 184.51708036372574,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "0",
+    "1"
+   ],
+   "n_events": 15,
+   "path": "Healthy Participants.zip!Healthy Participants/sourcedata/Sub 12.snirf",
+   "size": 699651
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1857,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "0f8c073f1e09c6b3",
+   "duration_s": 182.55099533054806,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "0",
+    "1"
+   ],
+   "n_events": 15,
+   "path": "Healthy Participants.zip!Healthy Participants/sourcedata/Sub 13.snirf",
+   "size": 694893
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1863,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "ffd35e58c18a9424",
+   "duration_s": 183.14082084050136,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "0",
+    "1"
+   ],
+   "n_events": 15,
+   "path": "Healthy Participants.zip!Healthy Participants/sourcedata/Sub 14.snirf",
+   "size": 696971
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1825,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "239cdd8aefc42c9c",
+   "duration_s": 179.40525927746376,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "0",
+    "1"
+   ],
+   "n_events": 14,
+   "path": "Healthy Participants.zip!Healthy Participants/sourcedata/Sub 15.snirf",
+   "size": 692130
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1856,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "767afadc42791101",
+   "duration_s": 182.45269107888916,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "0",
+    "1"
+   ],
+   "n_events": 15,
+   "path": "Healthy Participants.zip!Healthy Participants/sourcedata/Sub 16.snirf",
+   "size": 712675
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1866,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "483109667d6a7eb0",
+   "duration_s": 183.435733595478,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "0",
+    "1"
+   ],
+   "n_events": 15,
+   "path": "Healthy Participants.zip!Healthy Participants/sourcedata/Sub 17.snirf",
+   "size": 676768
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1867,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "bbba00557ad158de",
+   "duration_s": 183.5340378471369,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "0",
+    "1"
+   ],
+   "n_events": 15,
+   "path": "Healthy Participants.zip!Healthy Participants/sourcedata/Sub 18.snirf",
+   "size": 680777
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1861,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "9850fe5b9214d4e5",
+   "duration_s": 182.9442123371836,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "0",
+    "1"
+   ],
+   "n_events": 15,
+   "path": "Healthy Participants.zip!Healthy Participants/sourcedata/Sub 19.snirf",
+   "size": 677763
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1869,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "71fdf7cca63f3bdb",
+   "duration_s": 183.73064635045466,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "0",
+    "1"
+   ],
+   "n_events": 15,
+   "path": "Healthy Participants.zip!Healthy Participants/sourcedata/Sub 20.snirf",
+   "size": 679807
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1936,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "f3853efc3fa8d1d9",
+   "duration_s": 190.31703121159993,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "0",
+    "1"
+   ],
+   "n_events": 15,
+   "path": "Healthy Participants.zip!Healthy Participants/sub-1/nirs/sub-1_task-Motor_run-1_nirs.snirf",
+   "size": 686164
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1852,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "c70a24e09fd90583",
+   "duration_s": 182.05947407225364,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "0",
+    "1"
+   ],
+   "n_events": 15,
+   "path": "Healthy Participants.zip!Healthy Participants/sub-10/nirs/sub-10_task-Motor_run-10_nirs.snirf",
+   "size": 697153
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1856,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "ea7b339e7ca4db77",
+   "duration_s": 182.45269107888916,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "0",
+    "1"
+   ],
+   "n_events": 15,
+   "path": "Healthy Participants.zip!Healthy Participants/sub-11/nirs/sub-11_task-Motor_run-11_nirs.snirf",
+   "size": 694594
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1877,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "b4cb3feedad4aac4",
+   "duration_s": 184.51708036372574,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "0",
+    "1"
+   ],
+   "n_events": 15,
+   "path": "Healthy Participants.zip!Healthy Participants/sub-12/nirs/sub-12_task-Motor_run-12_nirs.snirf",
+   "size": 699651
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1857,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "0f8c073f1e09c6b3",
+   "duration_s": 182.55099533054806,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "0",
+    "1"
+   ],
+   "n_events": 15,
+   "path": "Healthy Participants.zip!Healthy Participants/sub-13/nirs/sub-13_task-Motor_run-13_nirs.snirf",
+   "size": 694893
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1863,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "ffd35e58c18a9424",
+   "duration_s": 183.14082084050136,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "0",
+    "1"
+   ],
+   "n_events": 15,
+   "path": "Healthy Participants.zip!Healthy Participants/sub-14/nirs/sub-14_task-Motor_run-14_nirs.snirf",
+   "size": 696971
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1825,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "239cdd8aefc42c9c",
+   "duration_s": 179.40525927746376,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "0",
+    "1"
+   ],
+   "n_events": 14,
+   "path": "Healthy Participants.zip!Healthy Participants/sub-15/nirs/sub-15_task-Motor_run-15_nirs.snirf",
+   "size": 692130
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1856,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "767afadc42791101",
+   "duration_s": 182.45269107888916,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "0",
+    "1"
+   ],
+   "n_events": 15,
+   "path": "Healthy Participants.zip!Healthy Participants/sub-16/nirs/sub-16_task-Motor_run-16_nirs.snirf",
+   "size": 712675
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1866,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "483109667d6a7eb0",
+   "duration_s": 183.435733595478,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "0",
+    "1"
+   ],
+   "n_events": 15,
+   "path": "Healthy Participants.zip!Healthy Participants/sub-17/nirs/sub-17_task-Motor_run-17_nirs.snirf",
+   "size": 676768
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1867,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "bbba00557ad158de",
+   "duration_s": 183.5340378471369,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "0",
+    "1"
+   ],
+   "n_events": 15,
+   "path": "Healthy Participants.zip!Healthy Participants/sub-18/nirs/sub-18_task-Motor_run-18_nirs.snirf",
+   "size": 680777
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1861,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "9850fe5b9214d4e5",
+   "duration_s": 182.9442123371836,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "0",
+    "1"
+   ],
+   "n_events": 15,
+   "path": "Healthy Participants.zip!Healthy Participants/sub-19/nirs/sub-19_task-Motor_run-19_nirs.snirf",
+   "size": 677763
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1871,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "21ca8d8a54591972",
+   "duration_s": 183.92725485377244,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Healthy Participants.zip!Healthy Participants/sub-2/nirs/sub-2_task-Motor_run-2_nirs.snirf",
+   "size": 712749
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1869,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "71fdf7cca63f3bdb",
+   "duration_s": 183.73064635045466,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "0",
+    "1"
+   ],
+   "n_events": 15,
+   "path": "Healthy Participants.zip!Healthy Participants/sub-20/nirs/sub-20_task-Motor_run-20_nirs.snirf",
+   "size": 679807
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1806,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "e3bff5e4f05aeba3",
+   "duration_s": 177.53747849594495,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Healthy Participants.zip!Healthy Participants/sub-3/nirs/sub-3_task-Motor_run-3_nirs.snirf",
+   "size": 682387
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1863,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "b7fc39a22b729780",
+   "duration_s": 183.14082084050136,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Healthy Participants.zip!Healthy Participants/sub-4/nirs/sub-4_task-Motor_run-4_nirs.snirf",
+   "size": 695111
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1852,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "f8fe89377de4bdb3",
+   "duration_s": 182.05947407225364,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Healthy Participants.zip!Healthy Participants/sub-5/nirs/sub-5_task-Motor_run-5_nirs.snirf",
+   "size": 639075
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1859,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "e78c068377cddf0d",
+   "duration_s": 182.74760383386584,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Healthy Participants.zip!Healthy Participants/sub-6/nirs/sub-6_task-Motor_run-6_nirs.snirf",
+   "size": 697190
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1862,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "ac1f8466d6ff3882",
+   "duration_s": 183.0425165888425,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Healthy Participants.zip!Healthy Participants/sub-7/nirs/sub-7_task-Motor_run-7_nirs.snirf",
+   "size": 677738
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1907,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "c5ad50f9b2ce539a",
+   "duration_s": 187.46620791349227,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Healthy Participants.zip!Healthy Participants/sub-8/nirs/sub-8_task-Motor_run-8_nirs.snirf",
+   "size": 707455
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 1899,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "009f775e32afbbd7",
+   "duration_s": 186.6797739002212,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "0",
+    "1"
+   ],
+   "n_events": 15,
+   "path": "Healthy Participants.zip!Healthy Participants/sub-9/nirs/sub-9_task-Motor_run-9_nirs.snirf",
+   "size": 703940
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3744,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "8a3f2c8801c7973f",
+   "duration_s": 368.0511182108626,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1"
+   ],
+   "n_events": 8,
+   "path": "Patient Participants.zip!Patient Participants/sourcedata/Sub 01.snirf",
+   "size": 613884
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3727,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "2372cc4e7e13455b",
+   "duration_s": 366.3799459326616,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1"
+   ],
+   "n_events": 7,
+   "path": "Patient Participants.zip!Patient Participants/sourcedata/Sub 02.snirf",
+   "size": 658506
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3722,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "8e620a48b9285d5b",
+   "duration_s": 365.8884246743672,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1"
+   ],
+   "n_events": 7,
+   "path": "Patient Participants.zip!Patient Participants/sourcedata/Sub 03.snirf",
+   "size": 661672
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 2573,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "f5e0bb2559ab4655",
+   "duration_s": 252.93683951830917,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Patient Participants.zip!Patient Participants/sourcedata/Sub 04.snirf",
+   "size": 901225
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 2557,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "ba1d2b95bde8df80",
+   "duration_s": 251.36397149176705,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1"
+   ],
+   "n_events": 7,
+   "path": "Patient Participants.zip!Patient Participants/sourcedata/Sub 05.snirf",
+   "size": 920268
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 2534,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "6db41ca902df7dca",
+   "duration_s": 249.1029737036127,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1"
+   ],
+   "n_events": 8,
+   "path": "Patient Participants.zip!Patient Participants/sourcedata/Sub 06.snirf",
+   "size": 903255
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 2807,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "c40296cd3b62e963",
+   "duration_s": 275.9400344064881,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1"
+   ],
+   "n_events": 7,
+   "path": "Patient Participants.zip!Patient Participants/sourcedata/Sub 07.snirf",
+   "size": 922584
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3744,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "8a3f2c8801c7973f",
+   "duration_s": 368.0511182108626,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1"
+   ],
+   "n_events": 8,
+   "path": "Patient Participants.zip!Patient Participants/sub-1/nirs/sub-1_task-Motor_run-1_nirs.snirf",
+   "size": 613884
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3727,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "2372cc4e7e13455b",
+   "duration_s": 366.3799459326616,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1"
+   ],
+   "n_events": 7,
+   "path": "Patient Participants.zip!Patient Participants/sub-2/nirs/sub-2_task-Motor_run-2_nirs.snirf",
+   "size": 658506
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 3722,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "8e620a48b9285d5b",
+   "duration_s": 365.8884246743672,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1"
+   ],
+   "n_events": 7,
+   "path": "Patient Participants.zip!Patient Participants/sub-3/nirs/sub-3_task-Motor_run-3_nirs.snirf",
+   "size": 661672
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 2573,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "f5e0bb2559ab4655",
+   "duration_s": 252.93683951830917,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [],
+   "n_events": 0,
+   "path": "Patient Participants.zip!Patient Participants/sub-4/nirs/sub-4_task-Motor_run-4_nirs.snirf",
+   "size": 901225
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 2557,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "ba1d2b95bde8df80",
+   "duration_s": 251.36397149176705,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1"
+   ],
+   "n_events": 7,
+   "path": "Patient Participants.zip!Patient Participants/sub-5/nirs/sub-5_task-Motor_run-5_nirs.snirf",
+   "size": 920268
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 2534,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "6db41ca902df7dca",
+   "duration_s": 249.1029737036127,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1"
+   ],
+   "n_events": 8,
+   "path": "Patient Participants.zip!Patient Participants/sub-6/nirs/sub-6_task-Motor_run-6_nirs.snirf",
+   "size": 903255
+  },
+  {
+   "format": "snirf",
+   "block": "nirs/data1",
+   "n_samples": 2807,
+   "n_series": 40,
+   "fs": 10.1725,
+   "fp": "c40296cd3b62e963",
+   "duration_s": 275.9400344064881,
+   "n_pairs": 20,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "data_types": [
+    1
+   ],
+   "conditions": [
+    "1"
+   ],
+   "n_events": 7,
+   "path": "Patient Participants.zip!Patient Participants/sub-7/nirs/sub-7_task-Motor_run-7_nirs.snirf",
+   "size": 922584
+  }
+ ],
+ "sidecars": [
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Healthy Participants.zip!Healthy Participants/sub-1/nirs/sub-1_task-Motor_run-1_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Healthy Participants.zip!Healthy Participants/sub-10/nirs/sub-10_task-Motor_run-10_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Healthy Participants.zip!Healthy Participants/sub-11/nirs/sub-11_task-Motor_run-11_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Healthy Participants.zip!Healthy Participants/sub-12/nirs/sub-12_task-Motor_run-12_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Healthy Participants.zip!Healthy Participants/sub-13/nirs/sub-13_task-Motor_run-13_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Healthy Participants.zip!Healthy Participants/sub-14/nirs/sub-14_task-Motor_run-14_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Healthy Participants.zip!Healthy Participants/sub-15/nirs/sub-15_task-Motor_run-15_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Healthy Participants.zip!Healthy Participants/sub-16/nirs/sub-16_task-Motor_run-16_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Healthy Participants.zip!Healthy Participants/sub-17/nirs/sub-17_task-Motor_run-17_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666664,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Healthy Participants.zip!Healthy Participants/sub-18/nirs/sub-18_task-Motor_run-18_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Healthy Participants.zip!Healthy Participants/sub-19/nirs/sub-19_task-Motor_run-19_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Healthy Participants.zip!Healthy Participants/sub-2/nirs/sub-2_task-Motor_run-2_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Healthy Participants.zip!Healthy Participants/sub-20/nirs/sub-20_task-Motor_run-20_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666664,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Healthy Participants.zip!Healthy Participants/sub-3/nirs/sub-3_task-Motor_run-3_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Healthy Participants.zip!Healthy Participants/sub-4/nirs/sub-4_task-Motor_run-4_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Healthy Participants.zip!Healthy Participants/sub-5/nirs/sub-5_task-Motor_run-5_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Healthy Participants.zip!Healthy Participants/sub-6/nirs/sub-6_task-Motor_run-6_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Healthy Participants.zip!Healthy Participants/sub-7/nirs/sub-7_task-Motor_run-7_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Healthy Participants.zip!Healthy Participants/sub-8/nirs/sub-8_task-Motor_run-8_nirs.json"
+  },
+  {
+   "SamplingFrequency": 10.172526041666666,
+   "NIRSChannelCount": 40,
+   "NIRSSourceOptodeCount": 8,
+   "NIRSDetectorOptodeCount": 8,
+   "TaskName": "Motor",
+   "path": "Healthy Participants.zip!Healthy Participants/sub-9/nirs/sub-9_task-Motor_run-9_nirs.json"
+  }
+ ],
+ "participants": [
+  {
+   "n": 20,
+   "ages": [
+    22.0,
+    21.0,
+    24.0,
+    22.0,
+    22.0,
+    23.0,
+    25.0,
+    26.0,
+    26.0,
+    27.0,
+    21.0,
+    22.0,
+    20.0,
+    22.0,
+    21.0,
+    22.0,
+    23.0,
+    22.0,
+    25.0,
+    26.0
+   ],
+   "groups": {},
+   "path": "Healthy Participants.zip!Healthy Participants/participants.tsv"
+  },
+  {
+   "n": 7,
+   "ages": [
+    76.0,
+    60.0,
+    60.0,
+    74.0,
+    40.0,
+    46.0,
+    72.0
+   ],
+   "groups": {},
+   "path": "Patient Participants.zip!Patient Participants/participants.tsv"
+  }
+ ],
+ "channels_tsv": [],
+ "events_types": {
+  "0": 124,
+  "1": 122
+ },
+ "errors": [],
+ "exts": {
+  "json": 112,
+  "tsv": 83,
+  "snirf": 54,
+  "m": 3,
+  "csv": 2
+ },
+ "n_files": 5,
+ "bytes": 28942854,
+ "n_entries": 254,
+ "bids_dirs": [
+  "nirs"
+ ],
+ "dup_skipped": 21,
+ "kind_counts": {
+  "readme": 2,
+  "participants": 2,
+  "generic": 42,
+  "snirf": 54,
+  "events": 27,
+  "nirs_json": 20
+ },
+ "state": "measured",
+ "seconds": 1.8,
+ "_enrich_note": "fields names_sample/readme and per-recording meta (acquisition metadata) left out; not read by the converter"
+}

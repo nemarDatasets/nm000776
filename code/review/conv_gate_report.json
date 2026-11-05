@@ -1,0 +1,46 @@
+{
+ "id": "figshare_31406649",
+ "cid": "figshare:31406649",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 785,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 532,
+   "warning:JSON_KEY_RECOMMENDED": 244,
+   "warning:EVENTS_TSV_MISSING": 8,
+   "warning:TOO_FEW_AUTHORS": 1
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 27,
+  "ok": 27,
+  "data_exact": 27,
+  "n_times_ok": 27,
+  "time_equal": 27,
+  "mne_ok": 27
+ },
+ "events": {
+  "expected": 238,
+  "tsv": 238,
+  "src_stim_rows": 238,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 27
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 160,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 160,
+ "bytes": 34668903,
+ "subjects": 27,
+ "hours": 1.61,
+ "verdict": "GATE_OK",
+ "reasons": []
+}

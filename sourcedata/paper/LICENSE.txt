@@ -1,0 +1,9 @@
+Paper: Offline and simulated-online fNIRS decoding of ankle movements for prospective exo-ankle control: a pilot study in healthy adults and ankle-impaired patients
+DOI: https://doi.org/10.3389/fnrgo.2026.1726286
+Journal / year: Frontiers in Neuroergonomics 2026
+File: 10.3389_fnrgo.2026.1726286.pdf (sha256 af17cc8c13fe51c39c8a54a6e8a1db1208e971d63ef86a85ae31283a3fb14483, 1448932 bytes)
+Downloaded from: https://www.frontiersin.org/journals/neuroergonomics/articles/10.3389/fnrgo.2026.1726286/pdf (final URL https://www.frontiersin.org/journals/neuroergonomics/articles/10.3389/fnrgo.2026.1726286/pdf)
+Version: publishedVersion
+Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
+Source of the licence statement: OpenAlex work https://openalex.org/W7222569762 location https://doi.org/10.3389/fnrgo.2026.1726286 field "license" = 'cc-by'; retrieved 2026-11-05T11:18:07Z.
+The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.
