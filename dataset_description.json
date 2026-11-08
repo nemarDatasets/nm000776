@@ -25,5 +25,9 @@
       "URL": "https://figshare.com/articles/dataset/_b_fNIRS_Dataset_of_Gait-Related_Ankle_Activity_across_Healthy_and_Drop_Foot_Patients_b_/31406649"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fnrgo.2026.1726286)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fnrgo.2026.1726286).",
+  "EthicsApprovals": [
+    "The studies involving humans were approved by AU/EA/2023/04/004,InstitutionalReviewBoardofAirUniversity, Islamabad.",
+    "Ethical approval was granted under AU/EA/2023/04/004 in accordance with the Declaration of Helsinki."
+  ]
 }

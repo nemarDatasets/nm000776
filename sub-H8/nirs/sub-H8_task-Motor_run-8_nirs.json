@@ -7,5 +7,7 @@
   "RecordingDuration": 187.466,
   "RecordingType": "continuous",
   "Manufacturer": "NIRx Medizintechnik GmbH",
-  "MiscChannelCount": 40
+  "MiscChannelCount": 40,
+  "ManufacturersModelName": "NIRSport2",
+  "NIRSPlacementScheme": "montage according to the 10-20 system, over primary motor cortex (see README)"
 }
