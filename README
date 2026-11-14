@@ -1,4 +1,6 @@
-# fNIRS during ankle movements in healthy adults and drop-foot patients (Ahmad et al. 2026)
+# fNIRS with motion during dorsiflexion and plantar flexion in healthy adults and drop-foot patients (Ahmad et al. 2026)
+
+[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.3389%2Ffnrgo.2026.1726286-blue)](https://doi.org/10.3389/fnrgo.2026.1726286)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
