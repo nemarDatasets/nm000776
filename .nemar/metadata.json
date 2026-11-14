@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "enriched",
-  "title": "fNIRS during ankle movements in healthy adults and drop-foot patients (Ahmad et al. 2026)",
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of ankle-related motor activity recorded over the primary motor cortex (M1) during rest, dorsiflexion, and plantar flexion, which are gait-cycle states. It includes 27 participants in two cohorts: 20 healthy controls and 7 patients with ankle mobility impairments, including drop-foot. Data were recorded with an NIRx NIRSport2 system and are provided in BIDS-NIRS format with SNIRF files, supporting offline and simulated-online decoding for exo-ankle control. This dataset is a BIDS-NIRS conversion of the figshare release by Naqash Ahmad, Hammad Nazeer, Noman Naseer, and Jamila Akhter.",
-  "methods_description": "Recordings were acquired with an NIRx NIRSport2 system at 10.1725 Hz using wavelengths of 760 and 850 nm. The 8 source by 8 detector montage gave 20 channels at 3 cm separation, placed over the motor cortex according to the 10-20 system. Participants performed rest, dorsiflexion, and plantar flexion of the ankle in a PsychoPy-controlled paradigm.",
+  "title": "fNIRS with motion during dorsiflexion and plantar flexion in healthy adults and drop-foot patients (Ahmad et al. 2026)",
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of ankle-related motor activity recorded over the primary motor cortex during rest, dorsiflexion, and plantar flexion. It includes 27 participants: 20 healthy controls and 7 patients with ankle mobility impairments (drop foot). The recordings are distributed in SNIRF format and organized according to BIDS-NIRS. They support offline and simulated-online decoding of ankle movements for prospective exo-ankle control.",
+  "methods_description": "Data were acquired with a NIRx NIRSport2 system at 10.1725 Hz using 760 and 850 nm wavelengths. The montage had 8 sources and 8 detectors, forming 20 channels at 3 cm separation over the motor cortex according to the 10-20 system. Participants performed rest, dorsiflexion, and plantar flexion of the ankle, cued by a PsychoPy paradigm.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,8 +15,20 @@
     },
     {
       "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Foot Drop",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "dorsiflexion"
+    },
+    {
+      "term": "plantar flexion"
+    },
+    {
+      "term": "gait"
     },
     {
       "term": "Motor Cortex",
@@ -24,16 +36,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
     },
     {
-      "term": "ankle movements"
+      "term": "brain-computer interface"
     },
     {
-      "term": "drop foot"
-    },
-    {
-      "term": "gait"
-    },
-    {
-      "term": "exo-ankle control"
+      "term": "exoskeleton"
     }
   ],
   "related_identifiers": [
@@ -79,5 +85,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "e7501e480f6fdbc4d54e78631094c819bd13547b08a8805deb3ab393c286ef4b"
+  "source_hash": "ff7e9001d0f3687d8ef5fc9d3092218e9a2da86ba58a792ae390034d7fa63df4"
 }
