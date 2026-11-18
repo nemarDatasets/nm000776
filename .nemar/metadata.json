@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "fNIRS with motion during dorsiflexion and plantar flexion in healthy adults and drop-foot patients (Ahmad et al. 2026)",
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of ankle-related motor activity recorded over the primary motor cortex during rest, dorsiflexion, and plantar flexion. It includes 27 participants: 20 healthy controls and 7 patients with ankle mobility impairments (drop foot). The recordings are distributed in SNIRF format and organized according to BIDS-NIRS. They support offline and simulated-online decoding of ankle movements for prospective exo-ankle control.",
-  "methods_description": "Data were acquired with a NIRx NIRSport2 system at 10.1725 Hz using 760 and 850 nm wavelengths. The montage had 8 sources and 8 detectors, forming 20 channels at 3 cm separation over the motor cortex according to the 10-20 system. Participants performed rest, dorsiflexion, and plantar flexion of the ankle, cued by a PsychoPy paradigm.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of ankle-related motor activity over the primary motor cortex in 27 participants: 20 healthy adults and 7 patients with ankle mobility impairments (drop foot). Participants performed a task with three gait-cycle states: rest, dorsiflexion, and plantar flexion. The data were collected to support offline and simulated-online decoding of ankle movements for prospective exo-ankle control, and are provided in BIDS-NIRS format with SNIRF files.",
+  "methods_description": "Data were recorded with a NIRx NIRSport2 system at 10.1725 Hz using 760 and 850 nm wavelengths. The 8 source by 8 detector montage gave 20 channels at 3 cm source-detector distance over the primary motor cortex, placed according to the 10-20 system. The task paradigm, delivered with PsychoPy, comprised rest, dorsiflexion and plantar flexion of the ankle.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,8 +18,11 @@
       "subject_scheme": "MeSH"
     },
     {
-      "term": "Foot Drop",
+      "term": "Motor Cortex",
       "subject_scheme": "MeSH"
+    },
+    {
+      "term": "drop foot"
     },
     {
       "term": "dorsiflexion"
@@ -28,18 +31,19 @@
       "term": "plantar flexion"
     },
     {
-      "term": "gait"
-    },
-    {
-      "term": "Motor Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+      "term": "exoskeleton control"
     },
     {
       "term": "brain-computer interface"
     },
     {
-      "term": "exoskeleton"
+      "term": "gait"
+    },
+    {
+      "term": "ankle"
+    },
+    {
+      "term": "rehabilitation"
     }
   ],
   "related_identifiers": [
@@ -85,5 +89,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "ff7e9001d0f3687d8ef5fc9d3092218e9a2da86ba58a792ae390034d7fa63df4"
+  "source_hash": "be9e0d5a72c8fe72e6f00c0724120059cebe862c54c30a6622fb4fd66e86325d"
 }
