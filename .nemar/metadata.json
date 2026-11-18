@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "fNIRS with motion during dorsiflexion and plantar flexion in healthy adults and drop-foot patients (Ahmad et al. 2026)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of ankle-related motor activity over the primary motor cortex in 27 participants: 20 healthy adults and 7 patients with ankle mobility impairments (drop foot). Participants performed a task with three gait-cycle states: rest, dorsiflexion, and plantar flexion. The data were collected to support offline and simulated-online decoding of ankle movements for prospective exo-ankle control, and are provided in BIDS-NIRS format with SNIRF files.",
-  "methods_description": "Data were recorded with a NIRx NIRSport2 system at 10.1725 Hz using 760 and 850 nm wavelengths. The 8 source by 8 detector montage gave 20 channels at 3 cm source-detector distance over the primary motor cortex, placed according to the 10-20 system. The task paradigm, delivered with PsychoPy, comprised rest, dorsiflexion and plantar flexion of the ankle.",
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of ankle-related motor activity recorded over the primary motor cortex during rest, dorsiflexion, and plantar flexion. It includes 27 participants: 20 healthy adults and 7 patients with ankle mobility impairments (drop foot). The recordings were made with a NIRx NIRSport2 system (760/850 nm) and converted to BIDS-NIRS in SNIRF format. The data support decoding of ankle movements for prospective exo-ankle control.",
+  "methods_description": "Recordings used a NIRx NIRSport2 system sampling at 10.1725 Hz at 760 and 850 nm, with an 8 source x 8 detector montage giving 20 channels over the primary motor cortex (10-20 system, 3 cm source-detector distance). Participants performed rest, dorsiflexion, and plantar flexion of the ankle in a PsychoPy-driven paradigm.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,14 +15,13 @@
     },
     {
       "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH"
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "Motor Cortex",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "drop foot"
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
     },
     {
       "term": "dorsiflexion"
@@ -31,19 +30,19 @@
       "term": "plantar flexion"
     },
     {
-      "term": "exoskeleton control"
-    },
-    {
-      "term": "brain-computer interface"
+      "term": "drop foot"
     },
     {
       "term": "gait"
     },
     {
-      "term": "ankle"
+      "term": "exoskeleton"
     },
     {
-      "term": "rehabilitation"
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "exo-ankle control"
     }
   ],
   "related_identifiers": [
@@ -89,5 +88,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "be9e0d5a72c8fe72e6f00c0724120059cebe862c54c30a6622fb4fd66e86325d"
+  "source_hash": "2c1840a14b8245d3a656fb87e4767908c2becc79df0aded295f2a17b8497d9bf"
 }
