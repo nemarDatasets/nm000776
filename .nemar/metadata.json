@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "fNIRS with motion during dorsiflexion and plantar flexion in healthy adults and drop-foot patients (Ahmad et al. 2026)",
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of ankle-related motor activity recorded over the primary motor cortex during rest, dorsiflexion, and plantar flexion. It includes 27 participants: 20 healthy adults and 7 patients with ankle mobility impairments (drop foot). The recordings were made with a NIRx NIRSport2 system (760/850 nm) and converted to BIDS-NIRS in SNIRF format. The data support decoding of ankle movements for prospective exo-ankle control.",
-  "methods_description": "Recordings used a NIRx NIRSport2 system sampling at 10.1725 Hz at 760 and 850 nm, with an 8 source x 8 detector montage giving 20 channels over the primary motor cortex (10-20 system, 3 cm source-detector distance). Participants performed rest, dorsiflexion, and plantar flexion of the ankle in a PsychoPy-driven paradigm.",
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of ankle-related motor activity recorded over the primary motor cortex during rest, dorsiflexion, and plantar flexion, which are gait-cycle states. It includes 27 participants: 20 healthy adults and 7 patients with ankle mobility impairments (drop foot). Data were recorded with an NIRx NIRSport2 system at two wavelengths and are provided in BIDS-NIRS format (SNIRF).",
+  "methods_description": "Recordings used an NIRx NIRSport2 system sampling at 10.1725 Hz with wavelengths of 760 and 850 nm. The 8 source by 8 detector montage gave 20 channels at 3 cm separation over the primary motor cortex, placed according to the 10-20 system. Participants performed rest, dorsiflexion, and plantar flexion of the ankle in a PsychoPy-controlled paradigm.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,15 +34,6 @@
     },
     {
       "term": "gait"
-    },
-    {
-      "term": "exoskeleton"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "exo-ankle control"
     }
   ],
   "related_identifiers": [
@@ -88,5 +79,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "2c1840a14b8245d3a656fb87e4767908c2becc79df0aded295f2a17b8497d9bf"
+  "source_hash": "9cd26322f1bdd85f0d27c330060c32befaa925df92377b73732aba7306ed42c2"
 }
