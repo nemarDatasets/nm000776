@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS with motion during dorsiflexion and plantar flexion in healthy adults and drop-foot patients (Ahmad et al. 2026)",
+  "Name": "fNIRS Dataset of Gait-Related Ankle Activity across Healthy and Drop Foot Patients",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
