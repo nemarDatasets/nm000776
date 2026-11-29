@@ -21,3 +21,7 @@ Every original file was screened (archives and office files member by member, HD
 
 - 10.3389_fnrgo.2026.1726286.pdf: Offline and simulated-online fNIRS decoding of ankle movements for prospective exo-ankle control: a pilot study in healthy adults and ankle-impaired patients (https://doi.org/10.3389/fnrgo.2026.1726286), publishedVersion, licence CC-BY; licence statement and source in paper/LICENSE.txt.
 
+
+## Changes in version 1.0.11 (2026-11-29)
+
+Files under sourcedata/ were edited for the identifier screen; see CHANGES 1.0.11 for the list. The upstream record (SourceDatasets) still holds the original files.

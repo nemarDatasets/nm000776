@@ -1,3 +1,12 @@
+1.0.11 2026-11-29
+  - SNIRF metadata scrubbed in 20 BIDS recording(s): MeasurementDate set to 1 January of the recording year (74 tag(s) over tree and archives). Signal data unchanged.
+  - sourcedata/figshare_31406649/Healthy Participants.zip: rewritten; 40 SNIRF file(s) with MeasurementDate set to 1 January; 2 entr(y/ies) removed (editor debris, images or documents, e.g. Healthy Participants/.ipynb_checkpoints/, Healthy Participants/sourcedata/.ipynb_checkpoints/). Other entries unchanged.
+  - sourcedata/figshare_31406649/Patient Participants.zip: rewritten; 14 SNIRF file(s) with MeasurementDate set to 1 January; 2 entr(y/ies) removed (editor debris, images or documents, e.g. Patient Participants/.ipynb_checkpoints/, Patient Participants/sourcedata/.ipynb_checkpoints/). Other entries unchanged.
+  - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png); sourcedata/paper/ (1: 10.3389_fnrgo.2026.1726286.pdf).
+  - The QC plots in code/qc/ can be regenerated with the conversion code; the QC summary in the README is unchanged.
+  - The paper PDF copy was removed; the paper stays cited by DOI in ReferencesAndLinks.
+  - Version in dataset_description.json set to 1.0.11 (was 1.0.10).
+
 1.0.10 2026-11-29
   - 2026-11-20: Name set to "fNIRS Dataset of Gait-Related Ankle Activity across Healthy and Drop Foot Patients" (it was "fNIRS with motion during dorsiflexion and plantar flexion in healthy adults and drop-foot patients (Ahmad et al. 2026)"); this is the Name of the first upload.
   - Authors set to the four authors of the figshare record 10.6084/m9.figshare.31406649.v1 as the figshare API lists them: Naqash Ahmad, Hammad Nazeer, Noman Naseer, Jamila Akhter (was the placeholder "Enter author names here").
