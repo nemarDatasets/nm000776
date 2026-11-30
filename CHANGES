@@ -1,3 +1,13 @@
+1.0.12 2026-11-30
+  - README and sourcedata/README: the statements that the paper PDF is included were corrected (the PDF was removed earlier, see below); only the files present are listed (the plain-text copy of the paper), and the paper stays cited by DOI.
+  - README and sourcedata/README: sourcedata/ is described as the release files as downloaded except for the de-identification edits recorded in CHANGES (it said 'exactly as downloaded'); the checksum and date notes say that the edited files no longer match the download.
+  - README: the SNIRF MeasurementDate is described as set to 1 January of the recording year, as recorded in CHANGES (it said year-month-01).
+  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
+  - code/README and code/qc/README: the removed QC PNG plots are no longer listed as present.
+  - sourcedata/README: heading no longer calls this copy private.
+  - No data file changed.
+  - Version in dataset_description.json set to 1.0.12 (was 1.0.11).
+
 1.0.11 2026-11-29
   - SNIRF metadata scrubbed in 20 BIDS recording(s): MeasurementDate set to 1 January of the recording year (74 tag(s) over tree and archives). Signal data unchanged.
   - sourcedata/figshare_31406649/Healthy Participants.zip: rewritten; 40 SNIRF file(s) with MeasurementDate set to 1 January; 2 entr(y/ies) removed (editor debris, images or documents, e.g. Healthy Participants/.ipynb_checkpoints/, Healthy Participants/sourcedata/.ipynb_checkpoints/). Other entries unchanged.
