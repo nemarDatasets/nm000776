@@ -1,3 +1,15 @@
+1.0.14	2026-12-20
+  - .nemar/metadata.json: the placeholder "Enter author names here" removed from the Creators (authors) field; the four verified creators remain. Authors in dataset_description.json already listed them.
+  - README: Key counts section added (27 subjects, 27 SNIRF recordings, 40 channels per recording, 10.1725 Hz, events status); Authors, Licence and Directory layout sections added.
+  - README: events corrected to 19 events.tsv files (238 events); 8 runs have no events.tsv (sub-H2 to sub-H8, sub-P4). The earlier statement that 27 runs had events is withdrawn.
+  - README: subject-label statement corrected (source codes are kept unchanged as labels).
+  - LICENSE: official NEMAR CC-BY-4.0 text added (matches License in dataset_description.json).
+  - sourcedata/subject_map.tsv removed: it mapped each source code to the same BIDS label (27 identity rows). No data file changed.
+  - sourcedata/paper/LICENSE.txt: now describes the included plain-text extraction (10.3389_fnrgo.2026.1726286.txt) and states that the PDF is not included.
+  - sourcedata/paper/10.3389_fnrgo.2026.1726286.txt: internal pipeline tag removed from the header.
+  - code/: local workstation paths, contact addresses and personal names replaced with neutral placeholders (no change to processing logic). Paths in code/ must be set by the user before re-running.
+  - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
+
 1.0.13 2026-12-15
   - Verified BIDS metadata and updated CHANGES date for publication.
 

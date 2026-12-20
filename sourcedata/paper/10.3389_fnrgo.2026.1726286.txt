@@ -1,7 +1,7 @@
 # Plain text of the paper: Naqash Ahmad (first author) (2026). Offline and simulated-online fNIRS decoding of ankle movements for prospective exo-ankle control: a pilot study in healthy adults and ankle-impaired patients. Frontiers in Neuroergonomics. https://doi.org/10.3389/fnrgo.2026.1726286
 # Source of this copy: https://www.frontiersin.org/journals/neuroergonomics/articles/10.3389/fnrgo.2026.1726286/pdf (publishedVersion), retrieved 2026-11-08T15:48:04Z; source sha256 af17cc8c13fe51c39c8a54a6e8a1db1208e971d63ef86a85ae31283a3fb14483.
 # Licence of this copy: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-# Converted to plain text by the facts lane (pypdf 6.21.4). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+# Converted to plain text (pypdf 6.21.4). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
 
 --- page 1 ---
 

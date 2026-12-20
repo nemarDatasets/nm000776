@@ -314,7 +314,7 @@
   {
    "file": "sub-H2/nirs/sub-H2_task-Motor_run-2_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-H2_task-Motor_run-2.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1"
+    "Did not find any events.tsv associated with sub-H2_task-Motor_run-2.\n\nThe search strings were:\n<PATH_TO_DATA>/ceph/groups/sdp1"
    ],
    "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
    "n_ch": 40,
@@ -370,7 +370,7 @@
   {
    "file": "sub-H3/nirs/sub-H3_task-Motor_run-3_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-H3_task-Motor_run-3.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1"
+    "Did not find any events.tsv associated with sub-H3_task-Motor_run-3.\n\nThe search strings were:\n<PATH_TO_DATA>/ceph/groups/sdp1"
    ],
    "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
    "n_ch": 40,
@@ -398,7 +398,7 @@
   {
    "file": "sub-H4/nirs/sub-H4_task-Motor_run-4_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-H4_task-Motor_run-4.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1"
+    "Did not find any events.tsv associated with sub-H4_task-Motor_run-4.\n\nThe search strings were:\n<PATH_TO_DATA>/ceph/groups/sdp1"
    ],
    "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
    "n_ch": 40,
@@ -426,7 +426,7 @@
   {
    "file": "sub-H5/nirs/sub-H5_task-Motor_run-5_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-H5_task-Motor_run-5.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1"
+    "Did not find any events.tsv associated with sub-H5_task-Motor_run-5.\n\nThe search strings were:\n<PATH_TO_DATA>/ceph/groups/sdp1"
    ],
    "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
    "n_ch": 40,
@@ -454,7 +454,7 @@
   {
    "file": "sub-H6/nirs/sub-H6_task-Motor_run-6_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-H6_task-Motor_run-6.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1"
+    "Did not find any events.tsv associated with sub-H6_task-Motor_run-6.\n\nThe search strings were:\n<PATH_TO_DATA>/ceph/groups/sdp1"
    ],
    "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
    "n_ch": 40,
@@ -482,7 +482,7 @@
   {
    "file": "sub-H7/nirs/sub-H7_task-Motor_run-7_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-H7_task-Motor_run-7.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1"
+    "Did not find any events.tsv associated with sub-H7_task-Motor_run-7.\n\nThe search strings were:\n<PATH_TO_DATA>/ceph/groups/sdp1"
    ],
    "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
    "n_ch": 40,
@@ -510,7 +510,7 @@
   {
    "file": "sub-H8/nirs/sub-H8_task-Motor_run-8_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-H8_task-Motor_run-8.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1"
+    "Did not find any events.tsv associated with sub-H8_task-Motor_run-8.\n\nThe search strings were:\n<PATH_TO_DATA>/ceph/groups/sdp1"
    ],
    "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
    "n_ch": 40,
@@ -644,7 +644,7 @@
   {
    "file": "sub-P4/nirs/sub-P4_task-Motor_run-4_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-P4_task-Motor_run-4.\n\nThe search strings were:\n/voyager/ceph/groups/sdp1"
+    "Did not find any events.tsv associated with sub-P4_task-Motor_run-4.\n\nThe search strings were:\n<PATH_TO_DATA>/ceph/groups/sdp1"
    ],
    "typed_by": "mne.io.read_raw_snirf (mne_bids maps NIRSCWHBO/HBR to misc)",
    "n_ch": 40,

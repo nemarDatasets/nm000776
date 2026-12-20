@@ -16,7 +16,27 @@ A functional near-infrared spectroscopy (fNIRS) dataset of ankle-related motor a
 - Creators (repository metadata): Naqash Ahmad; Hammad Nazeer; Noman Naseer; Jamila Akhter
 - Publication year: 2026
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
-- Associated paper: doi:10.3389/fnrgo.2026.1726286 (Offline and simulated-online fNIRS decoding of ankle movements for prospective exo-ankle control: a pilot study in healthy adults and ankle-impaired patients) [paper link (confirmed, reverse;title)]
+- Associated paper: doi:10.3389/fnrgo.2026.1726286 (Offline and simulated-online fNIRS decoding of ankle movements for prospective exo-ankle control: a pilot study in healthy adults and ankle-impaired patients) 
+## Key counts
+
+- Subjects: 27 (sub-H1 to sub-H20: 20 healthy; sub-P1 to sub-P7: 7 patients with ankle mobility impairment).
+- Recordings: 27 SNIRF files, one per subject (task Motor, under sub-*/nirs/).
+- Channels: 40 per recording (channels.tsv).
+- Sampling rate: 10.1725 Hz (10.17 Hz rounded), SamplingFrequency in each *_nirs.json.
+- Wavelengths: 760 and 850 nm.
+- Sessions: none (no session label in this copy).
+- Events: 238 events; 19 of the 27 runs have an events.tsv (see Events).
+
+## Authors
+
+- The Authors field in dataset_description.json and the Creators field in .nemar/metadata.json hold the four verified dataset creators of figshare record 10.6084/m9.figshare.31406649.v1: Naqash Ahmad, Hammad Nazeer, Noman Naseer, Jamila Akhter.
+- The placeholder "Enter author names here" is not present in either file.
+- The paper's author list is a different list. It is cited separately in "Paper and verification" and is not the dataset creator list.
+
+## Licence
+
+- Dataset licence: CC-BY-4.0 (License field in dataset_description.json).
+- Full licence text: LICENSE (official NEMAR CC-BY-4.0 text).
 
 ## Contents of this copy
 
@@ -41,7 +61,7 @@ A functional near-infrared spectroscopy (fNIRS) dataset of ankle-related motor a
 ## Conversion
 
 - SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 at conversion and later set to 1 January of the recording year (see CHANGES; set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
+- Subject labels: the source codes are kept unchanged as BIDS labels (sub-H1 to sub-H20, sub-P1 to sub-P7). No renaming was needed, so no source-to-label mapping file is part of this copy.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 27 of 27 converted files open with mne.io.read_raw_snirf (MNE-Python).
 
@@ -52,8 +72,8 @@ A functional near-infrared spectroscopy (fNIRS) dataset of ankle-related motor a
 
 ## Events
 
-- 238 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- For 27 runs the source BIDS events.tsv was copied as is (it is the curated event list).
+- 238 events in total, in 19 events.tsv files (one per run that has events). The other 8 runs (sub-H2, sub-H3, sub-H4, sub-H5, sub-H6, sub-H7, sub-H8, sub-P4) have no events.tsv in this copy.
+- trial_type is the stimulus name as stored in the source file; the column definitions are in task-Motor_events.json.
 - Condition labels found by the census (in the release files; not necessarily in events.tsv): 1; 0.
 
 ## Source data, code and quality checks (version 1.0.1)
@@ -67,7 +87,7 @@ A functional near-infrared spectroscopy (fNIRS) dataset of ankle-related motor a
 ## Paper and verification
 
 - Paper: Naqash Ahmad (first author) (2026). Offline and simulated-online fNIRS decoding of ankle movements for prospective exo-ankle control: a pilot study in healthy adults and ankle-impaired patients. Frontiers in Neuroergonomics. https://doi.org/10.3389/fnrgo.2026.1726286
-- Association with this dataset: confirmed (data statement: figshare record 10.6084/m9.figshare.31406649 describes the same 27 participants, montage and approval number as the paper / deposit ReferencesAn [...]; N: 20 healthy + 7 ankle-impaired patients / deposit 27 sub-* folders, 27 snirf; task: rest, dorsiflexion and plantar flexion of the ankle (PsychoPy paradigm) / deposit TaskName Motor; device: NIRSport2, 10.1725 Hz, 760/850 nm, 8 x 8 montage, 20 channels, 3 cm, motor cortex / deposit NIRx NIRSport 2; 10.1725 Hz; 8 sources, 8 detectors; 20 pair [...]; paper authors: Ahmad N., Nazeer H., Naseer N., Obaid Baig M., Shakil S., Tong K. (Air University); dataset_description.json Authors lists the four verified dataset creators).
+- Association with this dataset: confirmed (data statement: figshare record 10.6084/m9.figshare.31406649 describes the same 27 participants, montage and approval number as the paper / deposit ReferencesAn [...]; N: 20 healthy + 7 ankle-impaired patients / deposit 27 sub-* folders, 27 snirf; task: rest, dorsiflexion and plantar flexion of the ankle (PsychoPy paradigm) / deposit TaskName Motor; device: NIRSport2, 10.1725 Hz, 760/850 nm, 8 x 8 montage, 20 channels, 3 cm, motor cortex / deposit NIRx NIRSport 2; 10.1725 Hz; 8 sources, 8 detectors; 20 pair [...]; paper authors: Ahmad N., Nazeer H., Naseer N., Obaid Baig M., Shakil S., Tong K. (Air University); the dataset creators are listed under "Authors" above, not taken from the paper).
 - Checked against this deposit at commit b6d1505407d3 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Copy in this deposit: sourcedata/paper/10.3389_fnrgo.2026.1726286.txt (CC-BY; see sourcedata/paper/LICENSE.txt). The PDF is not included.
 - Agrees (7): device.sampling_rate_hz (10.1725); device.wavelengths_nm (760, 850); placement.n_sources (8); placement.n_detectors (8); placement.n_channels (20); participants.n (27); participants.age_unit (years).
@@ -80,3 +100,70 @@ A functional near-infrared spectroscopy (fNIRS) dataset of ankle-related motor a
 
 - Paper/report check, participants.age_mean: the paper states healthy: 23; patients: 61 (doi:10.3389/fnrgo.2026.1726286, page 3, paragraph 14); the deposited data show 32.963. The data were kept as released (raw data are the reference).
 - Paper/report check, participants.age_sd: the paper states healthy: 3; patients: 12 (doi:10.3389/fnrgo.2026.1726286, page 3, paragraph 14); the deposited data show 18.363. The data were kept as released (raw data are the reference).
+
+## Directory layout
+
+Every entry below exists in this copy (checked against the tree at version 1.0.14).
+
+```
+.bidsignore                      ignore rule for .nemar/
+.gitattributes                   git-annex rule for derivatives/neuralreport/
+.gitignore                       ignores .nemar/
+.github/workflows/               bids-validation.yml, pr-merge.yml, version-check.yml
+.nemar/metadata.json             NEMAR platform metadata (title, creators, keywords, licence)
+CHANGES                          version history
+LICENSE                          CC-BY-4.0 licence text (official NEMAR text)
+README                           this file
+dataset_description.json         BIDS dataset metadata (Version 1.0.14)
+participants.tsv                 27 rows: participant_id, sex, age
+participants.json                data dictionary for participants.tsv
+task-Motor_events.json           data dictionary for events.tsv (task Motor)
+sub-H1 ... sub-H20, sub-P1 ... sub-P7
+  nirs/                          per subject: *_nirs.snirf, *_nirs.json, *_channels.tsv,
+                                 *_optodes.tsv, *_coordsystem.json, and *_events.tsv where present
+derivatives/neuralreport/        NeuralReport QC report (README.md, dataset_description.json,
+                                 report.html, summary.json)
+code/                            conversion, QC, processing and review code and reports
+  README
+  summary.json
+  conversion/
+    reproduce.py, run.sh, requirements.txt
+    inputs/                      census_measure.json, census_row.json, plan_row.json
+    scripts/fnirs500/            census.py, census_build.py, census_curation.py,
+                                 census_fields.py, census_meta.py, census_positions.py,
+                                 classify.py, common.py, containers_report.py,
+                                 download.py, figshare_details.py, harvest_sources.py,
+                                 literature500.py, manifest.py, merge_extra.py,
+                                 next_wave.py, open_containers.py, osf_children.py,
+                                 papers_collect.py, papers_exa.py, papers_extract.py,
+                                 papers_lib.py, papers_link.py, report.py,
+                                 resolve_urls.py, verify.py, zenodo_harvest.py,
+                                 zenodo_probe.py, zenodo_report.py
+    scripts/fnirs_bids/          __init__.py, bids_writer.py, convert.py, dataset_text.py,
+                                 gate.py, model.py, packet.py, privacy.py, readers.py,
+                                 readers_table.py, readers_vendor.py, snirf_io.py, stage.py
+    scripts/fnirs_bids/configs/  figshare_31406649.json
+  pipeline/
+    convert_gate.sh, enrich.py, enrich_paper.py, fnirs_datescan.py,
+    fnirs_deposit.sh, loadcheck.py, qc.py, runner.sh
+  processing/
+    README, config.py, fnirs_pipeline.py
+  qc/
+    README, channels.json, recordings.tsv, units.json
+  review/
+    GATE.txt, REVIEW_PASS.txt, VERIFY_OK.txt, conv_conversion_report.json,
+    conv_gate_report.json, conv_validator.json, loadcheck.json,
+    packets__figshare_31406649.md, verify__figshare_31406649.md
+  paper_match/
+    MATCH.md, match.json
+  track2/
+    wave_dce.json
+sourcedata/                      original release files and paper text (see sourcedata/README)
+  README, LICENCE-source.txt
+  figshare_31406649/             Healthy Participants.zip, Patient Participants.zip,
+                                 finalloso.m, losopermutation.m, simulated.m,
+                                 MANIFEST.tsv (checksums), EXCLUDED.tsv (privacy-screen list)
+  paper/                         10.3389_fnrgo.2026.1726286.txt (paper text), LICENSE.txt
+```
+
+The source-to-label mapping file listed in earlier versions was removed in 1.0.14 (it was an identity mapping; see Conversion).
