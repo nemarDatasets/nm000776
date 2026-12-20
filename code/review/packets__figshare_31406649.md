@@ -1,7 +1,7 @@
 # Review packet: figshare_31406649
 
 - cid: figshare:31406649 | family: snirf | census format: snirf | device: NIRx | licence: CC-BY-4.0 | census hours 1.61 | census participants 20
-- BIDS tree: <PATH_TO_DATA>/fnirs-bids-20261104/work/figshare_31406649/bids
+- BIDS tree: <PATH_TO_DATA>/figshare_31406649/bids
 - converter snapshot: <PATH_TO_DATA>/fnirs-bids-20261104/code/fc1fc6c232/scripts/fnirs_bids (commit fc1fc6c232)
 - dataset config: <PATH_TO_DATA>/fnirs-bids-20261104/code/fc1fc6c232/scripts/fnirs_bids/configs/figshare_31406649.json
 
@@ -99,7 +99,7 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Enter author names here"
+    "<template placeholder, removed in 1.0.14>"
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.6084/m9.figshare.31406649.v1",

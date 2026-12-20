@@ -17,7 +17,7 @@
   - README and sourcedata/README: the statements that the paper PDF is included were corrected (the PDF was removed earlier, see below); only the files present are listed (the plain-text copy of the paper), and the paper stays cited by DOI.
   - README and sourcedata/README: sourcedata/ is described as the release files as downloaded except for the de-identification edits recorded in CHANGES (it said 'exactly as downloaded'); the checksum and date notes say that the edited files no longer match the download.
   - README: the SNIRF MeasurementDate is described as set to 1 January of the recording year, as recorded in CHANGES (it said year-month-01).
-  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
+  - README: the source-to-BIDS label mapping statement corrected; the identity table sourcedata/subject_map.tsv that it cited was removed in 1.0.14.
   - code/README and code/qc/README: the removed QC PNG plots are no longer listed as present.
   - sourcedata/README: heading no longer calls this copy private.
   - No data file changed.

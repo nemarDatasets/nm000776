@@ -62,7 +62,7 @@
    {
     "what": "authors",
     "paper": "Ahmad N. (first author), Nazeer H., Naseer N., Obaid Baig M., Shakil S., Tong K. (Air University)",
-    "deposit": "Authors field holds the placeholder 'Enter author names here'; Name '(Ahmad et al. 2026)'"
+    "deposit": "Authors field held a template placeholder (removed in 1.0.14); Name '(Ahmad et al. 2026)'"
    },
    {
     "what": "dates",
@@ -70,7 +70,7 @@
     "deposit": "figshare record 2026, v1"
    }
   ],
-  "note": "the deposit's Authors field is a placeholder ('Enter author names here')"
+  "note": "the deposit's Authors field held a template placeholder (removed in 1.0.14)"
  },
  "fields": [
   {

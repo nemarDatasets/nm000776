@@ -1,5 +1,5 @@
 VERIFY: RESOLVED
-Verifier: lane 7 code A, 2026-11-05T07:08Z. STATE gated_ok (fb-l7a-a1-0638), snapshot fc1fc6c232 (commit fc1fc6c). Tree R6/work/figshare_31406649/bids; dataset_text.participants reads every cohort participants.tsv and applies subject_prefix_map to its codes (as for the recordings).
+Verifier: lane 7 code A, 2026-11-05T07:08Z. STATE gated_ok (fb-l7a-a1-0638), snapshot fc1fc6c232 (commit fc1fc6c). Tree <PATH_TO_DATA>/figshare_31406649/bids; dataset_text.participants reads every cohort participants.tsv and applies subject_prefix_map to its codes (as for the recordings).
 P0-1 RESOLVED 27 subjects sub-H1..H20, sub-P1..P7 (unchanged), and participants.tsv now has sex and age per subject from the two cohort participants.tsv files (e.g. sub-H1 M 22); participants.json has age, sex; README "Columns sex, age come from the source participants.tsv ... (27 subjects)" (the false "no demographic columns" sentence is gone).
 P1-2 RESOLVED unchanged (subjects_expected 27 with evidence).
 

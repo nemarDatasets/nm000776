@@ -1483,7 +1483,7 @@
   "source_bids_description": {
     "Name": "Healthy",
     "Authors": [
-      "Enter author names here"
+      "<template placeholder, removed in 1.0.14>"
     ],
     "License": "CC0",
     "BIDSVersion": "1.10.0"
