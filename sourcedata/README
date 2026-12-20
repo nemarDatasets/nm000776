@@ -6,8 +6,8 @@
 - Title (repository metadata): fNIRS Dataset of Gait-Related Ankle Activity across Healthy and Drop Foot Patients
 - Retrieved: 2026-11-03T21:18:47Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
-- Files: 5 of 5 original files (28,942,854 of 28,942,854 bytes), same relative paths as released. Archives are not unpacked; the archives rewritten for de-identification are listed in CHANGES.
-- Checksums: figshare_31406649/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_md5_match": 5}. These checksums are those of the files as downloaded; files edited later (see CHANGES) no longer match them.
+- Files: 5 of 5 original files (28,942,854 of 28,942,854 bytes) as downloaded: the two archives and three .m files. Since 1.0.15 the two archives are unpacked in place (Healthy Participants/ and Patient Participants/, 251 members; each member checked by size and CRC32 against its archive entry) and the archive files are removed from this copy. Archive checksums as downloaded: Healthy Participants.zip sha256 a15a222a4c7a2772835db336bc5fc4d76361fb640a13d5c41f78bc7476c689ea, md5 5de2b0a364b9978e5d52d652bc9593c7, 20042968 bytes; Patient Participants.zip sha256 eb490eb0a4023b7f490f2992b0eff31c1a0ff1f5686b4537da29318f923e2d94, md5 5455d28a063ba1250b23cbd5db8bd2aa, 8865773 bytes. The archives were rewritten for de-identification in 1.0.11 (see CHANGES), so the copies in the repository history differ from these values.
+- Checksums: figshare_31406649/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_md5_match": 5}. These checksums are those of the files as downloaded; files edited later (see CHANGES) no longer match them. Since 1.0.15 MANIFEST.tsv lists the 251 unpacked members (sha256 and md5 computed from this copy) and the three top-level files; the two archive rows were removed.
 - Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 7 files) are not part of the release and are not included.
 
 ## Privacy screen of the original files
@@ -25,3 +25,13 @@ Every original file was screened (archives and office files member by member, HD
 ## Changes in version 1.0.11 (2026-11-29)
 
 Files under sourcedata/ were edited for the identifier screen; see CHANGES 1.0.11 for the list. The upstream record (SourceDatasets) still holds the original files.
+
+## Files in sourcedata/ (260 in total)
+
+- 251 unpacked archive members: Healthy Participants/ (184 files, 40 SNIRF copies) and Patient Participants/ (67 files, 14 SNIRF copies).
+- 5 top-level files of figshare_31406649/: finalloso.m, losopermutation.m, simulated.m, MANIFEST.tsv, EXCLUDED.tsv.
+- 4 other files: README, LICENCE-source.txt, paper/LICENSE.txt, paper/10.3389_fnrgo.2026.1726286.txt.
+
+## Changes in version 1.0.15 (2026-12-20)
+
+The two archives were unpacked in place (Healthy Participants/, Patient Participants/) and removed; see the Files and Checksums lines above. The SNIRF files under sourcedata/ still carry MeasurementTime (time of day) in /nirs/metaDataTags; the BIDS copies in this dataset do not. The template placeholders in both dataset_description.json files were replaced by "Not stated in the original release".

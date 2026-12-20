@@ -1,14 +1,17 @@
+1.0.15	2026-12-20
+  - sourcedata/figshare_31406649/: the two archives unpacked in place (Healthy Participants/, Patient Participants/; 251 members, each checked against its archive entry) and removed from the tree.
+  - MANIFEST.tsv: archive rows removed; 251 unpacked members added (hashes computed from this copy).
+  - Both cohort dataset_description.json files (sourcedata/): template placeholders replaced by "Not stated in the original release"; DatasetDOI set to the figshare DOI.
+  - code/pipeline/fnirs_deposit.sh: workstation paths and internal notes replaced by environment variables; code/paper_match/match.json: dangling file reference removed.
+  - Version set to 1.0.15 (was 1.0.14).
+
 1.0.14	2026-12-20
-  - .nemar/metadata.json: the placeholder "Enter author names here" removed from the Creators (authors) field; the four verified creators remain. Authors in dataset_description.json already listed them.
-  - README: Key counts section added (27 subjects, 27 SNIRF recordings, 40 channels per recording, 10.1725 Hz, events status); Authors, Licence and Directory layout sections added.
-  - README: events corrected to 19 events.tsv files (238 events); 8 runs have no events.tsv (sub-H2 to sub-H8, sub-P4). The earlier statement that 27 runs had events is withdrawn.
-  - README: subject-label statement corrected (source codes are kept unchanged as labels).
-  - LICENSE: official NEMAR CC-BY-4.0 text added (matches License in dataset_description.json).
-  - sourcedata/subject_map.tsv removed: it mapped each source code to the same BIDS label (27 identity rows). No data file changed.
-  - sourcedata/paper/LICENSE.txt: now describes the included plain-text extraction (10.3389_fnrgo.2026.1726286.txt) and states that the PDF is not included.
-  - sourcedata/paper/10.3389_fnrgo.2026.1726286.txt: internal pipeline tag removed from the header.
-  - code/: local workstation paths, contact addresses and personal names replaced with neutral placeholders (no change to processing logic). Paths in code/ must be set by the user before re-running.
-  - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
+  - .nemar/metadata.json: placeholder "Enter author names here" removed from Creators; the four verified creators remain.
+  - README: Key counts, Authors, Licence and Directory layout sections added; events corrected to 19 events.tsv files (238 events; sub-H2 to sub-H8 and sub-P4 have none); subject-label statement corrected.
+  - LICENSE: official NEMAR CC-BY-4.0 text added.
+  - sourcedata/subject_map.tsv removed (identity mapping, 27 rows; no data file changed); sourcedata/paper/LICENSE.txt and paper header updated.
+  - code/: workstation paths, contact addresses and personal names replaced with neutral placeholders (no change to processing logic).
+  - Version set to 1.0.14 (was 1.0.13).
 
 1.0.13 2026-12-15
   - Verified BIDS metadata and updated CHANGES date for publication.
@@ -24,21 +27,16 @@
   - Version in dataset_description.json set to 1.0.12 (was 1.0.11).
 
 1.0.11 2026-11-29
-  - SNIRF metadata scrubbed in 20 BIDS recording(s): MeasurementDate set to 1 January of the recording year (74 tag(s) over tree and archives). Signal data unchanged.
-  - sourcedata/figshare_31406649/Healthy Participants.zip: rewritten; 40 SNIRF file(s) with MeasurementDate set to 1 January; 2 entr(y/ies) removed (editor debris, images or documents, e.g. Healthy Participants/.ipynb_checkpoints/, Healthy Participants/sourcedata/.ipynb_checkpoints/). Other entries unchanged.
-  - sourcedata/figshare_31406649/Patient Participants.zip: rewritten; 14 SNIRF file(s) with MeasurementDate set to 1 January; 2 entr(y/ies) removed (editor debris, images or documents, e.g. Patient Participants/.ipynb_checkpoints/, Patient Participants/sourcedata/.ipynb_checkpoints/). Other entries unchanged.
-  - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png); sourcedata/paper/ (1: 10.3389_fnrgo.2026.1726286.pdf).
-  - The QC plots in code/qc/ can be regenerated with the conversion code; the QC summary in the README is unchanged.
-  - The paper PDF copy was removed; the paper stays cited by DOI in ReferencesAndLinks.
-  - Version in dataset_description.json set to 1.0.11 (was 1.0.10).
+  - SNIRF metadata scrubbed in 20 BIDS recordings: MeasurementDate set to 1 January of the recording year (74 tags over tree and archives). Signal data unchanged.
+  - Both figshare archives rewritten: 40 + 14 SNIRF MeasurementDate set to 1 January; 2 editor-debris entries removed from each.
+  - Removed (flagged by the identifier screen; none is a recording): code/qc/ 3 PNG plots (regenerable with the conversion code); sourcedata/paper/ PDF (paper stays cited by DOI).
+  - Version set to 1.0.11 (was 1.0.10).
 
 1.0.10 2026-11-29
-  - 2026-11-20: Name set to "fNIRS Dataset of Gait-Related Ankle Activity across Healthy and Drop Foot Patients" (it was "fNIRS with motion during dorsiflexion and plantar flexion in healthy adults and drop-foot patients (Ahmad et al. 2026)"); this is the Name of the first upload.
-  - Authors set to the four authors of the figshare record 10.6084/m9.figshare.31406649.v1 as the figshare API lists them: Naqash Ahmad, Hammad Nazeer, Noman Naseer, Jamila Akhter (was the placeholder "Enter author names here").
-  - README title set to the dataset Name (it gave an earlier name, "fNIRS with motion during dorsiflexion and plantar flexion in healthy adults and drop-foot patients (Ahmad et al. 2026)").
-  - CHANGES: every version now carries the date on which it was first recorded in this repository; names of internal work steps and people removed from the descriptions.
-  - Version in dataset_description.json set to 1.0.10.
-  - No data file changed.
+  - 2026-11-20: Name set to "fNIRS Dataset of Gait-Related Ankle Activity across Healthy and Drop Foot Patients"; README title updated to match.
+  - Authors set to the four creators of figshare record 10.6084/m9.figshare.31406649.v1 (was the placeholder "Enter author names here").
+  - CHANGES: each version carries the date first recorded in this repository; internal work-step and personal names removed.
+  - Version set to 1.0.10. No data file changed.
 
 1.0.9 2026-11-18
   - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
@@ -74,11 +72,11 @@
   - README Known issues: 2 disagreement(s) between the paper and the data recorded; the data were kept.
 
 1.0.1 2026-11-05
-  - sourcedata/ added: the original release files exactly as downloaded (5 files, 28,942,854 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
-  - code/ added: converter snapshot fc1fc6c232, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - sourcedata/paper/ added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt).
-  - code/qc/ added: unit check OK; channel layout CONSISTENT, 3 outlier recordings.
-  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
+  - sourcedata/ added: the original release files exactly as downloaded (5 files, 28,942,854 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, checksum checks, licence and retrieval notes.
+  - code/ added: converter snapshot, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
+  - sourcedata/paper/ added: open-access PDF of the paper (licence CC-BY).
+  - code/qc/ added (unit check OK; channel layout CONSISTENT, 3 outlier recordings).
+  - code/processing/ added: config.py and fnirs_pipeline.py (python code/processing/fnirs_pipeline.py --config code/processing/config.py: optical density, TDDR, Beer-Lambert, band-pass, epochs into derivatives/).
   - Name changed to "fNIRS during ankle movements in healthy adults and drop-foot patients (Ahmad et al. 2026)" (was "fNIRS Dataset of Gait-Related Ankle Activity across Healthy and Drop Foot Patients").
 
 1.0.0 2026-11-05

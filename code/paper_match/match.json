@@ -21,8 +21,7 @@
   "first_author": "Naqash Ahmad",
   "year": 2026,
   "licence_of_this_copy": "CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.",
-  "plain_text": "text/nm000776.txt",
-  "meta": "text/nm000776.meta.json"
+  "plain_text": "text/nm000776.txt"
  },
  "association": {
   "verdict": "confirmed",
@@ -310,7 +309,7 @@
  },
  "_paperenrich": {
   "written_by": "enrichment pipeline (paper/report match)",
-  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "screen": "automated identifier screen (dataset-specific terms)",
   "withheld_paths": [],
   "copy_licence": "CC-BY",
   "quotes": "as matched",
