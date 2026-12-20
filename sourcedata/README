@@ -28,7 +28,7 @@ Files under sourcedata/ were edited for the identifier screen; see CHANGES 1.0.1
 
 ## Files in sourcedata/ (260 in total)
 
-- 251 unpacked archive members: Healthy Participants/ (184 files, 40 SNIRF copies) and Patient Participants/ (67 files, 14 SNIRF copies).
+- 251 unpacked archive members: Healthy Participants/ (184 files, 40 SNIRF files) and Patient Participants/ (67 files, 14 SNIRF files). The 54 SNIRF files are 27 recordings, each also present as a BIDS-named copy in the dataset; the signal data of each pair are identical (checked sample by sample).
 - 5 top-level files of figshare_31406649/: finalloso.m, losopermutation.m, simulated.m, MANIFEST.tsv, EXCLUDED.tsv.
 - 4 other files: README, LICENCE-source.txt, paper/LICENSE.txt, paper/10.3389_fnrgo.2026.1726286.txt.
 
