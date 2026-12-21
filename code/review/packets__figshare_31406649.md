@@ -2,8 +2,8 @@
 
 - cid: figshare:31406649 | family: snirf | census format: snirf | device: NIRx | licence: CC-BY-4.0 | census hours 1.61 | census participants 20
 - BIDS tree: <PATH_TO_DATA>/figshare_31406649/bids
-- converter snapshot: <PATH_TO_DATA>/fnirs-bids-20261104/code/fc1fc6c232/scripts/fnirs_bids (commit fc1fc6c232)
-- dataset config: <PATH_TO_DATA>/fnirs-bids-20261104/code/fc1fc6c232/scripts/fnirs_bids/configs/figshare_31406649.json
+- converter snapshot: <PATH_TO_DATA>/<PIPELINE_CAMPAIGN>/code/fc1fc6c232/scripts/fnirs_bids (commit fc1fc6c232)
+- dataset config: <PATH_TO_DATA>/<PIPELINE_CAMPAIGN>/code/fc1fc6c232/scripts/fnirs_bids/configs/figshare_31406649.json
 
 ## Gate report
 ```json
@@ -108,10 +108,10 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter",
       "Version": "fc1fc6c232",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "CodeURL": "<UPSTREAM_CONVERTER_URL>",
+      "Description": "Conversion of the public release to BIDS-NIRS for a NEMAR BIDS archive copy"
     }
   ],
   "SourceDatasets": [
@@ -176,11 +176,11 @@ sub-P7	F	60
 ```
 # fNIRS Dataset of Gait-Related Ankle Activity across Healthy and Drop Foot Patients
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+Conversion of a public fNIRS data release to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
 ## Original description (repository metadata, shortened)
 
-A functional near-infrared spectroscopy (fNIRS) dataset of ankle-related motor activity recorded from the primary motor cortex (M1) during three gait-cycle states: rest, dorsiflexion, and plantar flexion. The dataset includes 27 participants across two cohorts: healthy controls (n=20; 10 male/10 [...]
+A functional near-infrared spectroscopy (fNIRS) dataset of ankle-related motor activity recorded from the primary motor cortex (M1) during three gait-cycle states: rest, dorsiflexion, and plantar flexion. The dataset includes 27 participants across two cohorts: healthy controls (n=20; 10 male/10 female; 23±3 years) and individuals with ankle mobility impairments (n=7; 4 male/3 female; 61±12 years) with conditions including left hemiplegia, diabetic neuropathy, and ankle instability. Signals were acquired using a NIRSport2 system with a 20-channel motor-cortex montage at 10.1725 Hz and dual wavelengths (760–850 nm). Task presentation was implemented in PsychoPy®, with a 180 s protocol for healthy participants and a 240 s protocol for patients to accommodate clinical constraints. Ethical approval was granted under AU/EA/2023/04/004 in accordance with the Declaration of Helsinki. The dataset supports standardized evaluation of ankle-state decoding pipelines, analysis of M1 hemodynamic responses across task blocks, and investigation of distribution shifts between healthy and impaired cohorts for rehabilitation-oriented brain–computer interface development.
 
 ## Source
 

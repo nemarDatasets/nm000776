@@ -10,7 +10,7 @@
 # DRYRUN=1 stops after the dedupe step.
 # Usage: fnirs_deposit.sh <ID> <snapdir>
 # Status: <dataset>/deposit/fnirs_deposit.status (last line DEP_DONE <nm> <sha> | DEP_HOLD | DEP_FAIL)
-: "${PATH_TO_DATA:?set PATH_TO_DATA}" "${PATH_TO_WORK:?set PATH_TO_WORK}" "${RUN_WORK:?set RUN_WORK}"
+: "${PATH_TO_DATA:?set PATH_TO_DATA}" "${PATH_TO_WORK:?set PATH_TO_WORK}" "${RUN_WORK:?set RUN_WORK}" "${DATASET_TOOL:?set DATASET_TOOL to the dataset CLI command}"
 set -uo pipefail
 ROOT="${PATH_TO_DATA}/<WORK_DIR>"; cd "$ROOT"
 R6="${PATH_TO_DATA}/<PIPELINE_DIR>"
@@ -100,7 +100,7 @@ elif [ $RESUME = 0 ]; then
   "$ROOT/env/bin/bids-validator-deno" "$T" --json > $RG/validate.json 2>$RG/validate.log
   NERR=$($PY -c "import json;d=json.load(open('$RG/validate.json'));print(sum(1 for i in d['issues']['issues'] if i.get('severity')=='error'))" 2>/dev/null || echo PARSE_FAIL)
   $PY -c "import json,collections;d=json.load(open('$RG/validate.json'));c=collections.Counter((i.get('severity'),i.get('code')) for i in d['issues']['issues']);print(dict(c))" > $RG/codes.txt 2>&1
-  "$WRAP" bash -c "export PATH=$TOOLS/gitshim:\$PATH; $NEMAR dataset validate '$T'" < /dev/null > $RG/nemar_validate.log 2>&1; NVRC=$?
+  "$WRAP" bash -c "export PATH=$TOOLS/gitshim:\$PATH; $DATASET_TOOL dataset validate '$T'" < /dev/null > $RG/nemar_validate.log 2>&1; NVRC=$?
   $PY $H/dabiconv_L4_privacy.py $T $RG > $RG/privacy.log 2>&1
   PF=$(grep -o "PRIVACY_FINDINGS [0-9]*" $RG/privacy.log | awk '{print $2}')
   $PY $H/ebrconv_privacy_bin.py $T $RG > $RG/privacy_bin.log 2>&1
@@ -141,7 +141,7 @@ while tot is None or off<tot:
     if not d["datasets"]: break
 json.dump({"datasets":rows,"total_count":tot},open(sys.argv[1],"w"))
 PYX
-for s in "${TERMS[@]}"; do echo "=== nemar search: $s" >> $DUP; timeout 90 $NEMAR dataset search "$s" --limit 10 2>&1 | clean >> $DUP; done
+for s in "${TERMS[@]}"; do echo "=== nemar search: $s" >> $DUP; timeout 90 $DATASET_TOOL dataset search "$s" --limit 10 2>&1 | clean >> $DUP; done
 $PY - $D/nemar_api_datasets.json "${TERMS[@]}" >> $DUP 2>&1 <<'PYX'
 import json,sys
 try: d=json.load(open(sys.argv[1]))
@@ -239,7 +239,7 @@ if [ "$HEAD" = "$RMAIN" ]; then MAINOK=1; else
 fi
 anx "git annex find --include='*' --format='\${key}\t\${bytesize}\t\${file}\n'" > $D/annexed.tsv
 NA=$(grep -c . $D/annexed.tsv)
-python3 $H/b3w8_pennepi_s3check.py $NM $D/s3_objects.tsv ${PATH_TO_WORK}/s3env > $D/s3check.log 2>&1; rm -f ${PATH_TO_WORK}/s3env
+python3 $H/s3check.py $NM $D/s3_objects.tsv ${PATH_TO_WORK}/s3env > $D/s3check.log 2>&1; rm -f ${PATH_TO_WORK}/s3env
 S3R=$(python3 - $D <<'PYX'
 import os,sys
 D=sys.argv[1]; s3={}
@@ -267,7 +267,7 @@ say "readback rc=$rbrc sha256_match_lines=$RBV mismatch=${RBM:-0} annexed=$NA ::
 GHA=$(curl -s -o /dev/null -w '%{http_code}' --max-time 60 https://github.com/nemarDatasets/$NM)
 say "anonymous github.com/nemarDatasets/$NM http=$GHA"
 [ "$GHA" = 404 ] || { say "DEP_FAIL anonymous github page http=$GHA"; exit 7; }
-echo "$(date -u +%FT%TZ) $NM head=$HEAD remote_main=$RMAIN annexed=$NA $S3R sha256_readback=$RBV/$NA private=true tags=0 releases=0 publish=none anon_github=404" > $W/VERIFY_OK
+echo "$(date -u +%FT%TZ) $NM head=$HEAD remote_main=$RMAIN annexed=$NA $S3R sha256_readback=$RBV/$NA access_status=<STATUS> tags=0 releases=0 publish=none anon_github=404" > $W/VERIFY_OK
 say "DEP_DONE $NM $HEAD"
 EV=$R6/events; mkdir -p $EV
 [ -e $EV/$SHORT.VERIFY_OK ] || { echo "$ID $NM $HEAD VERIFY_OK $(date -u +%FT%TZ)" > $EV/$SHORT.VERIFY_OK.tmp && mv $EV/$SHORT.VERIFY_OK.tmp $EV/$SHORT.VERIFY_OK; }

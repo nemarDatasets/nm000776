@@ -1,3 +1,8 @@
+1.0.17	2026-12-21
+  - README: truncated source text completed from the source record; section heading corrected.
+  - dataset_description.json: GeneratedBy name made neutral; Version set to 1.0.17 (was 1.0.16).
+  - code/: internal names, paths and tool names replaced by placeholders.
+
 1.0.16	2026-12-21
   - sub-*/nirs/*_events.tsv (19 files): the constant SNIRF pulse-amplitude column value (1.0 in every row) removed; onset, duration and trial_type kept. task-Motor_events.json: value entry removed. README Events section updated.
   - README: Channels section added (40 channels per recording, type MISC, units AU; why NIRSChannelCount is 0 and MiscChannelCount 40). Ethics section added.

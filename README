@@ -4,9 +4,9 @@
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
-## Original description (repository metadata, shortened)
+## Original description (repository metadata)
 
-A functional near-infrared spectroscopy (fNIRS) dataset of ankle-related motor activity recorded from the primary motor cortex (M1) during three gait-cycle states: rest, dorsiflexion, and plantar flexion. The dataset includes 27 participants across two cohorts: healthy controls (n=20; 10 male/10 [...]
+A functional near-infrared spectroscopy (fNIRS) dataset of ankle-related motor activity recorded from the primary motor cortex (M1) during three gait-cycle states: rest, dorsiflexion, and plantar flexion. The dataset includes 27 participants across two cohorts: healthy controls (n=20; 10 male/10 female; 23±3 years) and individuals with ankle mobility impairments (n=7; 4 male/3 female; 61±12 years) with conditions including left hemiplegia, diabetic neuropathy, and ankle instability. Signals were acquired using a NIRSport2 system with a 20-channel motor-cortex montage at 10.1725 Hz and dual wavelengths (760–850 nm). Task presentation was implemented in PsychoPy®, with a 180 s protocol for healthy participants and a 240 s protocol for patients to accommodate clinical constraints. Ethical approval was granted under AU/EA/2023/04/004 in accordance with the Declaration of Helsinki. The dataset supports standardized evaluation of ankle-state decoding pipelines, analysis of M1 hemodynamic responses across task blocks, and investigation of distribution shifts between healthy and impaired cohorts for rehabilitation-oriented brain–computer interface development.
 
 ## Source
 
@@ -90,7 +90,7 @@ dataset_description.json (EthicsApprovals) holds two statements, quoted exactly:
 - The SNIRF pulse-amplitude column (value = 1.0 in every row of every file; a constant, not an event code) was dropped from the 19 events.tsv files in version 1.0.16. It is kept in the original SNIRF files under sourcedata/figshare_31406649/.
 - Condition labels found by the census (in the release files; not necessarily in events.tsv): 1; 0.
 
-## Source data, code and quality checks (version 1.0.1)
+## Source data, code and quality checks
 
 - sourcedata/figshare_31406649/: the original release, unpacked in place from its two archives (Healthy Participants/ and Patient Participants/, 251 files, each checked against its archive entry) plus finalloso.m, losopermutation.m and simulated.m; with the de-identification edits listed in CHANGES (recording dates in the files set to 1 January of the recording year; template placeholders in dataset_description.json replaced; images, documents and editor debris removed) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen). sourcedata/ holds 260 files in total: 251 unpacked archive members (184 in Healthy Participants/, 67 in Patient Participants/; 54 SNIRF files, which are 27 recordings each held twice: under its original name in sourcedata/ and under its BIDS name in sub-*/nirs/, with identical signal data), 5 top-level files of figshare_31406649/ (3 .m scripts, MANIFEST.tsv, EXCLUDED.tsv) and 4 other files (sourcedata/README, LICENCE-source.txt, paper/LICENSE.txt, paper/10.3389_fnrgo.2026.1726286.txt).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
@@ -101,12 +101,12 @@ dataset_description.json (EthicsApprovals) holds two statements, quoted exactly:
 ## Paper and verification
 
 - Paper: Naqash Ahmad (first author) (2026). Offline and simulated-online fNIRS decoding of ankle movements for prospective exo-ankle control: a pilot study in healthy adults and ankle-impaired patients. Frontiers in Neuroergonomics. https://doi.org/10.3389/fnrgo.2026.1726286
-- Association with this dataset: confirmed (data statement: figshare record 10.6084/m9.figshare.31406649 describes the same 27 participants, montage and approval number as the paper / deposit ReferencesAn [...]; N: 20 healthy + 7 ankle-impaired patients / deposit 27 sub-* folders, 27 snirf; task: rest, dorsiflexion and plantar flexion of the ankle (PsychoPy paradigm) / deposit TaskName Motor; device: NIRSport2, 10.1725 Hz, 760/850 nm, 8 x 8 montage, 20 channels, 3 cm, motor cortex / deposit NIRx NIRSport 2; 10.1725 Hz; 8 sources, 8 detectors; 20 pair [...]; paper authors: Ahmad N., Nazeer H., Naseer N., Obaid Baig M., Shakil S., Tong K. (Air University); the dataset creators are listed under "Authors" above, not taken from the paper).
+- Association with this dataset: confirmed (data statement: figshare record 10.6084/m9.figshare.31406649 describes the same 27 participants, montage and approval number as the paper / deposit ReferencesAndLinks https://doi.org/10.6084/m9.figshare.31406649.v1 and https://doi.org/10.3389/fnrgo.2026.1726286; N: 20 healthy + 7 ankle-impaired patients / deposit 27 sub-* folders, 27 snirf; task: rest, dorsiflexion and plantar flexion of the ankle (PsychoPy paradigm) / deposit TaskName Motor; device: NIRSport2, 10.1725 Hz, 760/850 nm, 8 x 8 montage, 20 channels, 3 cm, motor cortex / deposit NIRx NIRSport 2; 10.1725 Hz; 8 sources, 8 detectors; 20 pairs; 760/850; paper authors: Ahmad N., Nazeer H., Naseer N., Obaid Baig M., Shakil S., Tong K. (Air University); the dataset creators are listed under "Authors" above, not taken from the paper).
 - Checked against this deposit at commit b6d1505407d3 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Copy in this deposit: sourcedata/paper/10.3389_fnrgo.2026.1726286.txt (CC-BY; see sourcedata/paper/LICENSE.txt). The PDF is not included.
 - Agrees (7): device.sampling_rate_hz (10.1725); device.wavelengths_nm (760, 850); placement.n_sources (8); placement.n_detectors (8); placement.n_channels (20); participants.n (27); participants.age_unit (years).
 - Filled in from the paper (3): ManufacturersModelName = NIRSport2 in *_nirs.json (27 files) (doi:10.3389/fnrgo.2026.1726286, page 3, paragraph 16); NIRSPlacementScheme = montage according to the 10-20 system, over primary motor cortex (see README) in *_nirs.json (27 files) (doi:10.3389/fnrgo.2026.1726286, page 3, paragraph 19; rule: descriptive); EthicsApprovals (two statements, see Ethics) in dataset_description.json (doi:10.3389/fnrgo.2026.1726286, page 13, paragraph 104).
-- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (3): placement.sd_distance_mm (30); placement.regions (primary motor cortex); participants.population (adults, patients: ankle mobility impairment (left hemiplegia, diabetic neuropath [...]).
+- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (3): placement.sd_distance_mm (30); placement.regions (primary motor cortex); participants.population (adults, patients: ankle mobility impairment (left hemiplegia, diabetic neuropathy, ankle instability).
 - Disagrees (2): participants.age_mean: deposit 32.963, paper healthy: 23; patients: 61; participants.age_sd: deposit 18.363, paper healthy: 3; patients: 12. The data were kept; see Known issues.
 - Ethics (paper): "The studies involving humans were approved by AU/EA/2023/04/004, Institutional Review Board of Air University, Islamabad." "Ethical approval was granted under AU/EA/2023/04/004 in accordance with the Declaration of Helsinki." (doi:10.3389/fnrgo.2026.1726286, page 13, paragraph 104); consent: "Written informed consent was obtained from all participants prior to enrolment.".
 
@@ -117,7 +117,7 @@ dataset_description.json (EthicsApprovals) holds two statements, quoted exactly:
 
 ## Directory layout
 
-Every entry below exists in this copy (checked against the tree at version 1.0.16).
+Every entry below exists in this copy (checked against the tree at version 1.0.17).
 
 ```
 .bidsignore                      ignore rule for .nemar/
@@ -128,7 +128,7 @@ Every entry below exists in this copy (checked against the tree at version 1.0.1
 CHANGES                          version history
 LICENSE                          CC-BY-4.0 licence text (official NEMAR text)
 README                           this file
-dataset_description.json         BIDS dataset metadata (Version 1.0.16)
+dataset_description.json         BIDS dataset metadata (Version 1.0.17)
 participants.tsv                 27 rows: participant_id, sex, age
 participants.json                data dictionary for participants.tsv
 task-Motor_events.json           data dictionary for events.tsv (task Motor)

@@ -6,10 +6,10 @@
   "branch": "main",
   "sha": "b6d1505407d32d5c5baaf1dd4ea296d5bf2dbc1e",
   "commit_date": "2026-11-05T19:58:27+00:00",
-  "commit_subject": "Update NEMAR metadata (pipeline: enriched) [skip ci]",
+  "commit_subject": "Update NEMAR metadata (pipeline: enriched)",
   "cloned_utc": "2026-11-08T15:51:27Z",
   "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only",
-  "commit_note": "checked against this copy at version 1.0.16 (see README Paper and verification)"
+  "commit_note": "checked against this copy at version 1.0.17 (facts unchanged since 1.0.16; see README Paper and verification)"
  },
  "document": {
   "k": 0,
