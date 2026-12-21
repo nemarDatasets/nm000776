@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Dataset of Gait-Related Ankle Activity across Healthy and Drop Foot Patients",
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of ankle-related motor activity recorded over the primary motor cortex (M1) during rest, dorsiflexion, and plantar flexion, which are three gait-cycle states. It includes 27 participants: 20 healthy controls and 7 patients with ankle mobility impairment (drop foot). Recordings are provided in BIDS-NIRS format as SNIRF files, using two wavelengths (760 and 850 nm) and 40 channels per recording.",
-  "methods_description": "fNIRS was recorded with a NIRx device at about 10.17 Hz using 760 and 850 nm wavelengths and 40 channels over M1. Participants performed a motor task with rest, dorsiflexion, and plantar flexion. Data were converted from the original figshare release to BIDS-NIRS with SNIRF files, without filtering or resampling.",
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of ankle-related motor activity recorded over the primary motor cortex during rest, dorsiflexion, and plantar flexion. It includes 27 participants: 20 healthy controls and 7 individuals with ankle mobility impairments such as left hemiplegia, diabetic neuropathy, and ankle instability. The data support evaluation of ankle-state decoding pipelines, analysis of motor cortex hemodynamic responses, and study of distribution shifts between healthy and impaired cohorts for rehabilitation-oriented brain-computer interfaces.",
+  "methods_description": "Signals were acquired with a NIRSport2 system using a 20-channel motor-cortex montage at 10.1725 Hz with dual wavelengths (760 and 850 nm). Task presentation used PsychoPy, with a 180 s protocol for healthy participants and a 240 s protocol for patients. Data were converted to BIDS-NIRS in SNIRF format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,21 +21,36 @@
       "term": "fNIRS"
     },
     {
-      "term": "gait"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "ankle movement"
     },
     {
+      "term": "motor cortex"
+    },
+    {
       "term": "drop foot"
     },
     {
-      "term": "Motor Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+      "term": "brain-computer interface"
     },
     {
-      "term": "brain-computer interface"
+      "term": "gait"
+    },
+    {
+      "term": "hemiplegia"
+    },
+    {
+      "term": "diabetic neuropathy"
+    },
+    {
+      "term": "dorsiflexion"
+    },
+    {
+      "term": "plantar flexion"
     }
   ],
   "related_identifiers": [
@@ -47,7 +62,7 @@
     {
       "identifier": "10.3389/fnrgo.2026.1726286",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000776",
@@ -81,5 +96,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a63b30d0c3264bcbf8d885a23d301b8dc13a9b1278bcfb1553eb1c4ecf6e31a6"
+  "source_hash": "30ac4e001fbe752013a03ee74d24e511e09e61a4550da6a0bb88e8df961b0c4b"
 }
