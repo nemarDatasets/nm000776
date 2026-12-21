@@ -2,7 +2,7 @@
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.3389%2Ffnrgo.2026.1726286-blue)](https://doi.org/10.3389/fnrgo.2026.1726286)
 
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+BIDS-NIRS conversion of a public fNIRS data release (BIDS 1.10, SNIRF). Please cite the original release.
 
 ## Original description (repository metadata)
 
@@ -101,7 +101,7 @@ dataset_description.json (EthicsApprovals) holds two statements, quoted exactly:
 ## Paper and verification
 
 - Paper: Naqash Ahmad (first author) (2026). Offline and simulated-online fNIRS decoding of ankle movements for prospective exo-ankle control: a pilot study in healthy adults and ankle-impaired patients. Frontiers in Neuroergonomics. https://doi.org/10.3389/fnrgo.2026.1726286
-- Association with this dataset: confirmed (data statement: figshare record 10.6084/m9.figshare.31406649 describes the same 27 participants, montage and approval number as the paper / deposit ReferencesAndLinks https://doi.org/10.6084/m9.figshare.31406649.v1 and https://doi.org/10.3389/fnrgo.2026.1726286; N: 20 healthy + 7 ankle-impaired patients / deposit 27 sub-* folders, 27 snirf; task: rest, dorsiflexion and plantar flexion of the ankle (PsychoPy paradigm) / deposit TaskName Motor; device: NIRSport2, 10.1725 Hz, 760/850 nm, 8 x 8 montage, 20 channels, 3 cm, motor cortex / deposit NIRx NIRSport 2; 10.1725 Hz; 8 sources, 8 detectors; 20 pairs; 760/850; paper authors: Ahmad N., Nazeer H., Naseer N., Obaid Baig M., Shakil S., Tong K. (Air University); the dataset creators are listed under "Authors" above, not taken from the paper).
+- Correspondence with the paper (data statement: figshare record 10.6084/m9.figshare.31406649 describes the same 27 participants, montage and approval number as the paper / deposit ReferencesAndLinks https://doi.org/10.6084/m9.figshare.31406649.v1 and https://doi.org/10.3389/fnrgo.2026.1726286; N: 20 healthy + 7 ankle-impaired patients / deposit 27 sub-* folders, 27 snirf; task: rest, dorsiflexion and plantar flexion of the ankle (PsychoPy paradigm) / deposit TaskName Motor; device: NIRSport2, 10.1725 Hz, 760/850 nm, 8 x 8 montage, 20 channels, 3 cm, motor cortex / deposit NIRx NIRSport 2; 10.1725 Hz; 8 sources, 8 detectors; 20 pairs; 760/850; paper authors: Ahmad N., Nazeer H., Naseer N., Obaid Baig M., Shakil S., Tong K. (Air University); the dataset creators are listed under "Authors" above, not taken from the paper).
 - Checked against this deposit at commit b6d1505407d3 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Copy in this deposit: sourcedata/paper/10.3389_fnrgo.2026.1726286.txt (CC-BY; see sourcedata/paper/LICENSE.txt). The PDF is not included.
 - Agrees (7): device.sampling_rate_hz (10.1725); device.wavelengths_nm (760, 850); placement.n_sources (8); placement.n_detectors (8); placement.n_channels (20); participants.n (27); participants.age_unit (years).
@@ -117,7 +117,7 @@ dataset_description.json (EthicsApprovals) holds two statements, quoted exactly:
 
 ## Directory layout
 
-Every entry below exists in this copy (checked against the tree at version 1.0.17).
+Every entry below exists in this copy (checked against the tree at version 1.0.19).
 
 ```
 .bidsignore                      ignore rule for .nemar/
@@ -128,7 +128,7 @@ Every entry below exists in this copy (checked against the tree at version 1.0.1
 CHANGES                          version history
 LICENSE                          CC-BY-4.0 licence text (official NEMAR text)
 README                           this file
-dataset_description.json         BIDS dataset metadata (Version 1.0.17)
+dataset_description.json         BIDS dataset metadata (Version 1.0.19)
 participants.tsv                 27 rows: participant_id, sex, age
 participants.json                data dictionary for participants.tsv
 task-Motor_events.json           data dictionary for events.tsv (task Motor)

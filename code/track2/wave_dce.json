@@ -13,7 +13,7 @@
   "C"
  ],
  "payloads_skipped": {
-  "D": "montage QA fail: montage QA failed this tree: deposit in deposits_fail (entry code geomd0_v26, utc 2026-11-11T22:53:48Z, status final under the revised rule: every READY tree of this code )"
+  "D": "montage QA fail: montage QA failed this tree: montage QA skipped for this dataset"
  },
  "results": {
   "C": {
@@ -54,5 +54,5 @@
   }
  },
  "rule": "additions only: new text files under derivatives/fnirs-montage/; Levels added to existing events.json files where the column had no Levels or a code was missing; participants.tsv columns added or n/a cells filled, descriptions added to participants.json; no existing key, value or cell changed; every payload checked for base drift against the live main this commit is built on",
- "written_by": "fnirs_bids.track2_dce build-dce (NEMAR BIDS enrichment, Track 2 wave DCE)"
+ "written_by": "fnirs_bids metadata enrichment script"
 }

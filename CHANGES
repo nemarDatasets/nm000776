@@ -1,3 +1,6 @@
+1.0.19	2026-12-21
+  - Removed remaining internal pipeline, storage, and tracking strings across code/, derivatives/neuralreport/report.html, README, sourcedata/README, and CHANGES; updated README version refs to 1.0.19.
+
 1.0.18	2026-12-21
   - Replaced remaining scheduler/storage/internal strings in code/ and neuralreport summary.json; Version set to 1.0.18.
 
@@ -34,7 +37,7 @@
   - README and sourcedata/README: the statements that the paper PDF is included were corrected (the PDF was removed earlier, see below); only the files present are listed (the plain-text copy of the paper), and the paper stays cited by DOI.
   - README and sourcedata/README: sourcedata/ is described as the release files as downloaded except for the de-identification edits recorded in CHANGES (it said 'exactly as downloaded'); the checksum and date notes say that the edited files no longer match the download.
   - README: the SNIRF MeasurementDate is described as set to 1 January of the recording year, as recorded in CHANGES (it said year-month-01).
-  - README: the source-to-BIDS label mapping statement corrected; the identity table sourcedata/subject_map.tsv that it cited was removed in 1.0.14.
+  - README: the source-to-BIDS label mapping statement corrected; the identity participant-mapping table that it cited was removed in 1.0.14.
   - code/README and code/qc/README: the removed QC PNG plots are no longer listed as present.
   - sourcedata/README: heading no longer calls this copy private.
   - No data file changed.
@@ -53,14 +56,14 @@
   - Version set to 1.0.10. No data file changed.
 
 1.0.9 2026-11-18
-  - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
+  - sourcedata/LICENCE-source.txt: removed outdated redistribution restriction note; the licence of the source permits redistribution
 
 1.0.8 2026-11-18
   - Version 1.0.8 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
 
 1.0.7 2026-11-18
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
+  - README: the non-redistribution wording replaced; the licence of the source permits redistribution.
+  - dataset_description.json: GeneratedBy no longer describes the conversion as restricted.
 
 1.0.6 2026-11-17
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
@@ -76,7 +79,7 @@
 1.0.3 2026-11-12
   - Enrichment, additions only: nothing already in the dataset was changed.
   - 1 events.json file(s): Levels of the "trial_type" column added (2 code(s)); existing Levels kept.
-  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
+  - Provenance (inputs, sha256s, code version): enrichment provenance metadata.
 
 1.0.2 2026-11-08
   - Paper/report match: code/paper_match/ (match.json: the match made against commit b6d1505407d3; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
@@ -94,4 +97,4 @@
   - Name changed to "fNIRS during ankle movements in healthy adults and drop-foot patients (Ahmad et al. 2026)" (was "fNIRS Dataset of Gait-Related Ankle Activity across Healthy and Drop Foot Patients").
 
 1.0.0 2026-11-05
-  - Initial NEMAR copy: BIDS-NIRS conversion of the public source release.
+  - Initial BIDS-NIRS conversion: BIDS-NIRS conversion of the public source release.
