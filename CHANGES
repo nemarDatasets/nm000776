@@ -1,5 +1,8 @@
+1.0.20	2026-12-21
+  - Scrubbed remaining template strings in code/pipeline/enrich.py, code/conversion/scripts/fnirs500/census_positions.py, and CHANGES 1.0.14; updated version notes to 1.0.20.
+
 1.0.19	2026-12-21
-  - Removed remaining internal pipeline, storage, and tracking strings across code/, derivatives/neuralreport/report.html, README, sourcedata/README, and CHANGES; updated README version refs to 1.0.19.
+  - Scrubbed internal strings in code/, neuralreport/report.html, README, sourcedata/README, and CHANGES; version 1.0.19.
 
 1.0.18	2026-12-21
   - Replaced remaining scheduler/storage/internal strings in code/ and neuralreport summary.json; Version set to 1.0.18.
@@ -16,17 +19,17 @@
   - Version set to 1.0.16 (was 1.0.15).
 
 1.0.15	2026-12-20
-  - sourcedata/figshare_31406649/: the two archives unpacked in place (Healthy Participants/, Patient Participants/; 251 members, each checked against its archive entry) and removed from the tree.
+  - sourcedata/figshare_31406649/: unpacked both archives in place (Healthy & Patient Participants/; 251 verified members) and removed archive containers.
   - MANIFEST.tsv: archive rows removed; 251 unpacked members added (hashes computed from this copy).
   - Both cohort dataset_description.json files (sourcedata/): template placeholders replaced by "Not stated in the original release"; DatasetDOI set to the figshare DOI.
-  - code/pipeline/fnirs_deposit.sh: workstation paths and internal notes replaced by environment variables; code/paper_match/match.json: dangling file reference removed.
+  - code/pipeline/fnirs_deposit.sh: paths replaced by env vars; code/paper_match/match.json: dangling ref removed.
   - Version set to 1.0.15 (was 1.0.14).
 
 1.0.14	2026-12-20
   - .nemar/metadata.json: placeholder "Enter author names here" removed from Creators; the four verified creators remain.
   - README: Key counts, Authors, Licence and Directory layout sections added; events corrected to 19 events.tsv files (238 events; sub-H2 to sub-H8 and sub-P4 have none); subject-label statement corrected.
   - LICENSE: official NEMAR CC-BY-4.0 text added.
-  - sourcedata/subject_map.tsv removed (identity mapping, 27 rows; no data file changed); sourcedata/paper/LICENSE.txt and paper header updated.
+  - identity participant-mapping table removed (27 rows; data unchanged); sourcedata/paper/LICENSE.txt and paper header updated.
   - code/: workstation paths, contact addresses and personal names replaced with neutral placeholders (no change to processing logic).
   - Version set to 1.0.14 (was 1.0.13).
 

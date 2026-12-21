@@ -117,7 +117,7 @@ dataset_description.json (EthicsApprovals) holds two statements, quoted exactly:
 
 ## Directory layout
 
-Every entry below exists in this copy (checked against the tree at version 1.0.19).
+Every entry below exists in this copy (checked against the tree at version 1.0.20).
 
 ```
 .bidsignore                      ignore rule for .nemar/
@@ -128,7 +128,7 @@ Every entry below exists in this copy (checked against the tree at version 1.0.1
 CHANGES                          version history
 LICENSE                          CC-BY-4.0 licence text (official NEMAR text)
 README                           this file
-dataset_description.json         BIDS dataset metadata (Version 1.0.19)
+dataset_description.json         BIDS dataset metadata (Version 1.0.20)
 participants.tsv                 27 rows: participant_id, sex, age
 participants.json                data dictionary for participants.tsv
 task-Motor_events.json           data dictionary for events.tsv (task Motor)

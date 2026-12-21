@@ -2,7 +2,7 @@
 
 - Paper: Naqash Ahmad (first author) (2026). Offline and simulated-online fNIRS decoding of ankle movements for prospective exo-ankle control: a pilot study in healthy adults and ankle-impaired patients. Frontiers in Neuroergonomics. https://doi.org/10.3389/fnrgo.2026.1726286
 - Association: confirmed (data statement: figshare record 10.6084/m9.figshare.31406649 describes the same 27 participants, montage and approval number as the paper / deposit ReferencesAndLinks https://doi.org/10.6084/m9.figshare.31406649.v1 and https://doi.org/10.3389/fnrgo.2026.1726286; N: 20 healthy + 7 ankle-impaired patients / deposit 27 sub-* folders, 27 snirf; task: rest, dorsiflexion and plantar flexion of the ankle (PsychoPy paradigm) / deposit TaskName Motor; device: NIRSport2, 10.1725 Hz, 760/850 nm, 8 x 8 montage, 20 channels, 3 cm, motor cortex / deposit NIRx NIRSport 2; 10.1725 Hz; 8 sources, 8 detectors; 20 pairs; 760/850; authors: Ahmad N. (first author), Nazeer H., Naseer N., Obaid Baig M., Shakil S., Tong K. (Air University) / deposit Authors field lists the four creators of the source record (see README, Authors)).
-- Checked against the paper, the source record (figshare 10.6084/m9.figshare.31406649.v1) and this copy at version 1.0.17 (facts unchanged since 1.0.16).
+- Checked against the paper, the source record (figshare 10.6084/m9.figshare.31406649.v1) and this copy at version 1.0.20 (facts unchanged since 1.0.16).
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper or the source record; source and page are given for each.
 - Verdicts: agree = same value; fill = stated by the paper or source record, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
