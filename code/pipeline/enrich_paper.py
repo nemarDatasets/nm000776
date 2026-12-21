@@ -206,7 +206,7 @@ def resolve(pid, plan, links, out_dir, download=True):
                f'Source of the licence statement: {c["licence_source"]}; retrieved {d["time"]}.',
                'The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.']
         if c['licence'].startswith('cc-by-nc'):
-            lic.append('Non-commercial licence: included only because this NEMAR copy is private and non-commercial; '
+            lic.append('Non-commercial licence: included only when source redistribution terms require attribution or non-commercial handling; '
                        'remove before any public or commercial release.')
         with open(os.path.join(od, 'LICENSE.txt'), 'w') as fh:
             fh.write('\n'.join(lic) + '\n')
