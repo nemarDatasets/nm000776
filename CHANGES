@@ -1,3 +1,11 @@
+1.0.16	2026-12-21
+  - sub-*/nirs/*_events.tsv (19 files): the constant SNIRF pulse-amplitude column value (1.0 in every row) removed; onset, duration and trial_type kept. task-Motor_events.json: value entry removed. README Events section updated.
+  - README: Channels section added (40 channels per recording, type MISC, units AU; why NIRSChannelCount is 0 and MiscChannelCount 40). Ethics section added.
+  - dataset_description.json: EthicsApprovals replaced by the two statements, quoted verbatim from the paper and the source record.
+  - code/pipeline/fnirs_deposit.sh: internal identifiers replaced by placeholders (bash -n checked).
+  - code/paper_match/MATCH.md and match.json: stale statements (placeholder Authors, n/a ethics, device model not stated) updated; internal paths and pipeline names removed.
+  - Version set to 1.0.16 (was 1.0.15).
+
 1.0.15	2026-12-20
   - sourcedata/figshare_31406649/: the two archives unpacked in place (Healthy Participants/, Patient Participants/; 251 members, each checked against its archive entry) and removed from the tree.
   - MANIFEST.tsv: archive rows removed; 251 unpacked members added (hashes computed from this copy).

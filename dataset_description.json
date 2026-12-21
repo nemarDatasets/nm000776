@@ -31,8 +31,8 @@
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fnrgo.2026.1726286).",
   "EthicsApprovals": [
-    "The studies involving humans were approved by AU/EA/2023/04/004,InstitutionalReviewBoardofAirUniversity, Islamabad.",
+    "The studies involving humans were approved by AU/EA/2023/04/004, Institutional Review Board of Air University, Islamabad. The studies were conducted in accordance with the local legislation and institutional requirements. The participants provided their written informed consent to participate in this study.",
     "Ethical approval was granted under AU/EA/2023/04/004 in accordance with the Declaration of Helsinki."
   ],
-  "Version": "1.0.15"
+  "Version": "1.0.16"
 }

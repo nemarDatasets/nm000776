@@ -13,8 +13,5 @@
       "0": "meaning not stated in the source",
       "1": "meaning not stated in the source"
     }
-  },
-  "value": {
-    "Description": "Stimulus amplitude / marker value as stored in the source file"
   }
 }
