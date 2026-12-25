@@ -1,3 +1,7 @@
+1.0.21	2026-12-25
+  - README: removed descriptions of the sourcedata/ folder, which is no longer part of this copy.
+  - participants.json: participant_id description corrected.
+
 1.0.20	2026-12-21
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Scrubbed remaining template strings in code/pipeline/enrich.py, code/conversion/scripts/fnirs500/census_positions.py, and CHANGES 1.0.14; updated version notes to 1.0.20.

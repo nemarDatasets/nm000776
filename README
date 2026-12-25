@@ -1,6 +1,6 @@
 # fNIRS Dataset of Gait-Related Ankle Activity across Healthy and Drop Foot Patients
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+The original source files are not part of this NEMAR copy (the sourcedata/ folder of earlier versions was removed on 2026-12-25). They remain available from the figshare record under Source.
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.3389%2Ffnrgo.2026.1726286-blue)](https://doi.org/10.3389/fnrgo.2026.1726286)
 
@@ -45,7 +45,7 @@ A functional near-infrared spectroscopy (fNIRS) dataset of ankle-related motor a
 - Recordings converted: 27 of 27 selected (snirf files in the release); subjects: 27; total duration: 1.61 h.
 - fNIRS recording files found by the census, by format: {'snirf': 27}. Only the snirf files were converted.
 - Other files in the release, not converted (file type: count, from the census inventory): {'m': 3, 'csv': 2}. They stay available from the source repository.
-- The two cohorts reuse the labels sub-1..; this copy prefixes them H (healthy) and P (patients). The SNIRF copies under sourcedata/figshare_31406649/ (one folder per cohort) are the same recordings and are not converted twice.
+- The two cohorts reuse the labels sub-1..; this copy prefixes them H (healthy) and P (patients).
 - Tasks (BIDS task labels): Motor.
 - Device (census): NIRx.
 - Wavelengths (census, nm): 760; 850.
@@ -89,23 +89,21 @@ dataset_description.json (EthicsApprovals) holds two statements, quoted exactly:
 
 - 238 events in total, in 19 events.tsv files (one per run that has events). The other 8 runs (sub-H2, sub-H3, sub-H4, sub-H5, sub-H6, sub-H7, sub-H8, sub-P4) have no events.tsv in this copy.
 - Columns are onset, duration and trial_type. trial_type is the SNIRF stimulus name (/nirs/stim*/name) as stored in the source file: 0 or 1. The source does not state what 0 and 1 mean; task-Motor_events.json says so.
-- The SNIRF pulse-amplitude column (value = 1.0 in every row of every file; a constant, not an event code) was dropped from the 19 events.tsv files in version 1.0.16. It is kept in the original SNIRF files under sourcedata/figshare_31406649/.
+- The SNIRF pulse-amplitude column (value = 1.0 in every row of every file; a constant, not an event code) was dropped from the 19 events.tsv files in version 1.0.16. It remains in the SNIRF files of the source release.
 - Condition labels found by the census (in the release files; not necessarily in events.tsv): 1; 0.
 
-## Source data, code and quality checks
+## Code and quality checks
 
-- sourcedata/figshare_31406649/: the original release, unpacked in place from its two archives (Healthy Participants/ and Patient Participants/, 251 files, each checked against its archive entry) plus finalloso.m, losopermutation.m and simulated.m; with the de-identification edits listed in CHANGES (recording dates in the files set to 1 January of the recording year; template placeholders in dataset_description.json replaced; images, documents and editor debris removed) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen). sourcedata/ holds 260 files in total: 251 unpacked archive members (184 in Healthy Participants/, 67 in Patient Participants/; 54 SNIRF files, which are 27 recordings each held twice: under its original name in sourcedata/ and under its BIDS name in sub-*/nirs/, with identical signal data), 5 top-level files of figshare_31406649/ (3 .m scripts, MANIFEST.tsv, EXCLUDED.tsv) and 4 other files (sourcedata/README, LICENCE-source.txt, paper/LICENSE.txt, paper/10.3389_fnrgo.2026.1726286.txt).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/: the conversion code and inputs used for this copy, run.sh and reproduce.py (both expect the source release, downloaded separately from figshare), review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 3 outlier recordings.
-- sourcedata/paper/10.3389_fnrgo.2026.1726286.txt: plain text of the open-access paper (CC-BY; see sourcedata/paper/LICENSE.txt). The PDF is not included in this copy; the paper is cited by DOI.
 
 ## Paper and verification
 
 - Paper: Naqash Ahmad (first author) (2026). Offline and simulated-online fNIRS decoding of ankle movements for prospective exo-ankle control: a pilot study in healthy adults and ankle-impaired patients. Frontiers in Neuroergonomics. https://doi.org/10.3389/fnrgo.2026.1726286
 - Correspondence with the paper (data statement: figshare record 10.6084/m9.figshare.31406649 describes the same 27 participants, montage and approval number as the paper / deposit ReferencesAndLinks https://doi.org/10.6084/m9.figshare.31406649.v1 and https://doi.org/10.3389/fnrgo.2026.1726286; N: 20 healthy + 7 ankle-impaired patients / deposit 27 sub-* folders, 27 snirf; task: rest, dorsiflexion and plantar flexion of the ankle (PsychoPy paradigm) / deposit TaskName Motor; device: NIRSport2, 10.1725 Hz, 760/850 nm, 8 x 8 montage, 20 channels, 3 cm, motor cortex / deposit NIRx NIRSport 2; 10.1725 Hz; 8 sources, 8 detectors; 20 pairs; 760/850; paper authors: Ahmad N., Nazeer H., Naseer N., Obaid Baig M., Shakil S., Tong K. (Air University); the dataset creators are listed under "Authors" above, not taken from the paper).
 - Checked against this deposit at commit b6d1505407d3 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.3389_fnrgo.2026.1726286.txt (CC-BY; see sourcedata/paper/LICENSE.txt). The PDF is not included.
+- No copy of the paper is included; it is cited by DOI.
 - Agrees (7): device.sampling_rate_hz (10.1725); device.wavelengths_nm (760, 850); placement.n_sources (8); placement.n_detectors (8); placement.n_channels (20); participants.n (27); participants.age_unit (years).
 - Filled in from the paper (3): ManufacturersModelName = NIRSport2 in *_nirs.json (27 files) (doi:10.3389/fnrgo.2026.1726286, page 3, paragraph 16); NIRSPlacementScheme = montage according to the 10-20 system, over primary motor cortex (see README) in *_nirs.json (27 files) (doi:10.3389/fnrgo.2026.1726286, page 3, paragraph 19; rule: descriptive); EthicsApprovals (two statements, see Ethics) in dataset_description.json (doi:10.3389/fnrgo.2026.1726286, page 13, paragraph 104).
 - Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (3): placement.sd_distance_mm (30); placement.regions (primary motor cortex); participants.population (adults, patients: ankle mobility impairment (left hemiplegia, diabetic neuropathy, ankle instability).
@@ -119,7 +117,7 @@ dataset_description.json (EthicsApprovals) holds two statements, quoted exactly:
 
 ## Directory layout
 
-Every entry below exists in this copy (checked against the tree at version 1.0.20).
+Every entry below exists in this copy (checked against the tree at version 1.0.21).
 
 ```
 .bidsignore                      ignore rule for .nemar/
@@ -130,7 +128,7 @@ Every entry below exists in this copy (checked against the tree at version 1.0.2
 CHANGES                          version history
 LICENSE                          CC-BY-4.0 licence text (official NEMAR text)
 README                           this file
-dataset_description.json         BIDS dataset metadata (Version 1.0.20)
+dataset_description.json         BIDS dataset metadata (Version 1.0.21)
 participants.tsv                 27 rows: participant_id, sex, age
 participants.json                data dictionary for participants.tsv
 task-Motor_events.json           data dictionary for events.tsv (task Motor)
@@ -174,12 +172,6 @@ code/                            conversion, QC, processing and review code and 
     MATCH.md, match.json
   track2/
     wave_dce.json
-sourcedata/                      original release files and paper text (see sourcedata/README)
-  README, LICENCE-source.txt
-  figshare_31406649/             Healthy Participants/, Patient Participants/ (unpacked
-                                 from the original archives), finalloso.m, losopermutation.m, simulated.m,
-                                 MANIFEST.tsv (checksums), EXCLUDED.tsv (privacy-screen list)
-  paper/                         10.3389_fnrgo.2026.1726286.txt (paper text), LICENSE.txt
 ```
 
 The source-to-label mapping file listed in earlier versions was removed in 1.0.14 (it was an identity mapping; see Conversion).
