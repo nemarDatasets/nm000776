@@ -1,5 +1,7 @@
 # fNIRS Dataset of Gait-Related Ankle Activity across Healthy and Drop Foot Patients
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.3389%2Ffnrgo.2026.1726286-blue)](https://doi.org/10.3389/fnrgo.2026.1726286)
 
 BIDS-NIRS conversion of a public fNIRS data release (BIDS 1.10, SNIRF). Please cite the original release.

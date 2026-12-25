@@ -1,8 +1,0 @@
-current_name,sub,ses,task,run,acq,cond,cond_match,duration
-./Sub 01,1,,Motor,1,,Drop Foot ,,
-./Sub 04,4,,Motor,4,,Drop Foot ,,
-./Sub 07,7,,Motor,7,,Drop Foot ,,
-./Sub 05,5,,Motor,5,,Drop Foot ,,
-./Sub 06,6,,Motor,6,,Drop Foot ,,
-./Sub 02,2,,Motor,2,,Drop Foot ,,
-./Sub 03,3,,Motor,3,,Drop Foot ,,
