@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Dataset of Gait-Related Ankle Activity across Healthy and Drop Foot Patients",
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of ankle-related motor activity recorded over the primary motor cortex during rest, dorsiflexion, and plantar flexion, which are gait-cycle states. It includes 27 participants: 20 healthy controls and 7 individuals with ankle mobility impairments such as hemiplegia, diabetic neuropathy, and ankle instability. Data were acquired with a 20-channel NIRSport2 montage at 10.1725 Hz and two wavelengths (760 and 850 nm). The dataset supports evaluating ankle-state decoding pipelines, analysing M1 hemodynamic responses, and studying distribution shifts between healthy and impaired cohorts for rehabilitation brain-computer interfaces.",
-  "methods_description": "Signals were recorded with a NIRSport2 system using a 20-channel motor-cortex montage at 10.1725 Hz with 760 and 850 nm wavelengths. Tasks (rest, dorsiflexion, plantar flexion) were presented in PsychoPy, with a 180 s protocol for healthy participants and a 240 s protocol for patients.",
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of ankle-related motor activity recorded over the primary motor cortex during rest, dorsiflexion, and plantar flexion. It includes 27 participants: 20 healthy controls and 7 individuals with ankle mobility impairments such as left hemiplegia, diabetic neuropathy, and ankle instability. The data support evaluation of ankle-state decoding pipelines, analysis of M1 hemodynamic responses, and study of distribution shifts between healthy and impaired cohorts for rehabilitation-oriented brain-computer interfaces.",
+  "methods_description": "Signals were acquired with a NIRSport2 system using a 20-channel motor-cortex montage at 10.1725 Hz with dual wavelengths (760 and 850 nm). Task presentation used PsychoPy, with a 180 s protocol for healthy participants and a 240 s protocol for patients. Data were converted to BIDS-NIRS (SNIRF format).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,15 +24,17 @@
       "term": "ankle movement"
     },
     {
-      "term": "gait"
-    },
-    {
-      "term": "drop foot"
-    },
-    {
       "term": "Motor Cortex",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+    },
+    {
+      "term": "Gait",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
+    },
+    {
+      "term": "foot drop"
     },
     {
       "term": "brain-computer interface"
@@ -82,5 +84,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a90d134ee88b74786ab7c8557fd1729276aeb643623092cf7d9cf61201d1699a"
+  "source_hash": "54d708180cf12e2ec60dc0ea60dd8810eb96f787c8f81e23b93064d3dee81d8a"
 }
