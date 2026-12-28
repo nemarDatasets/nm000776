@@ -75,7 +75,7 @@ dataset_description.json (EthicsApprovals) holds two statements, quoted exactly:
 
 ## Channels
 
-- Each of the 27 recordings has 40 channels in its *_channels.tsv, all with type MISC, units AU and status good. They are the 20 NIRx source–detector pairs (names such as S1_D1 760 and S1_D1 850), each measured at 760 nm and 850 nm.
+- Each of the 27 recordings has 40 channels in its *_channels.tsv, all with type MISC and units AU. One of the 1,080 channels is marked bad (see Known issues), the others good. They are the 20 NIRx source–detector pairs (names such as S1_D1 760 and S1_D1 850), each measured at 760 nm and 850 nm.
 - Why MISC: the source's own BIDS channels.tsv labels these channels MISC, and the conversion kept that type (see Conversion). The channel type is not re-labelled.
 - Why the sidecar says NIRSChannelCount 0 and MiscChannelCount 40: BIDS counts a channel under NIRSChannelCount only when its channels.tsv type is NIRS. Because the type is MISC, the count of 40 is in MiscChannelCount. Both files describe the same 40 channels.
 
@@ -110,6 +110,7 @@ dataset_description.json (EthicsApprovals) holds two statements, quoted exactly:
 
 ## Known issues
 
+- Channel quality: S5_D7 760 in sub-H7 is marked bad. It gets less than 1% of the typical light (the median over the channels of the recording) in 67% of the one-second windows, and no heartbeat is visible in its spectrum. No other channel is, for at least half of the recording, zero or negative, constant, flat at a ceiling, or this dark. In nine other channels no heartbeat is visible either, but they get more light and are not marked: S5_D5 760 in sub-H11 and sub-H12, S1_D2 760 in sub-H7, sub-H17, sub-H18 and sub-H20, S2_D1 760 in sub-H5, S5_D7 850 in sub-H7 and S5_D7 760 in sub-P1. Check them before computing HbO and HbR. A heartbeat here is a peak at least twice as high as its surroundings at the pulse frequency common to the channels (0.8 to 2 Hz).
 - Paper/report check, participants.age_mean: the paper states healthy: 23; patients: 61 (doi:10.3389/fnrgo.2026.1726286, page 3, paragraph 14); the deposited data show 32.963. The data were kept as released (raw data are the reference).
 - Paper/report check, participants.age_sd: the paper states healthy: 3; patients: 12 (doi:10.3389/fnrgo.2026.1726286, page 3, paragraph 14); the deposited data show 18.363. The data were kept as released (raw data are the reference).
 
