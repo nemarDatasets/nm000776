@@ -104,7 +104,7 @@ dataset_description.json (EthicsApprovals) holds two statements, quoted exactly:
 - No copy of the paper is included; it is cited by DOI.
 - Agrees (7): device.sampling_rate_hz (10.1725); device.wavelengths_nm (760, 850); placement.n_sources (8); placement.n_detectors (8); placement.n_channels (20); participants.n (27); participants.age_unit (years).
 - Filled in from the paper (3): ManufacturersModelName = NIRSport2 in *_nirs.json (27 files) (doi:10.3389/fnrgo.2026.1726286, page 3, paragraph 16); NIRSPlacementScheme = montage according to the 10-20 system, over primary motor cortex (see README) in *_nirs.json (27 files) (doi:10.3389/fnrgo.2026.1726286, page 3, paragraph 19; rule: descriptive); EthicsApprovals (two statements, see Ethics) in dataset_description.json (doi:10.3389/fnrgo.2026.1726286, page 13, paragraph 104).
-- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (3): placement.sd_distance_mm (30); placement.regions (primary motor cortex); participants.population (adults, patients: ankle mobility impairment (left hemiplegia, diabetic neuropathy, ankle instability).
+- Stated by the paper, not in the BIDS metadata of this deposit (not written into data or participant files) (3): placement.sd_distance_mm (30); placement.regions (primary motor cortex); participants.population (adults, patients: ankle mobility impairment (left hemiplegia, diabetic neuropathy, ankle instability).
 - Disagrees (2): participants.age_mean: deposit 32.963, paper healthy: 23; patients: 61; participants.age_sd: deposit 18.363, paper healthy: 3; patients: 12. The data were kept; see Known issues.
 - Ethics (paper): "The studies involving humans were approved by AU/EA/2023/04/004, Institutional Review Board of Air University, Islamabad." "Ethical approval was granted under AU/EA/2023/04/004 in accordance with the Declaration of Helsinki." (doi:10.3389/fnrgo.2026.1726286, page 13, paragraph 104); consent: "Written informed consent was obtained from all participants prior to enrolment.".
 
@@ -166,7 +166,6 @@ code/                            conversion, QC, processing and review code and 
     GATE.txt, REVIEW_PASS.txt, VERIFY_OK.txt, conv_conversion_report.json,
     conv_gate_report.json, conv_validator.json, loadcheck.json,
     packets__figshare_31406649.md, verify__figshare_31406649.md
-    MATCH.md, match.json
   track2/
     wave_dce.json
 ```

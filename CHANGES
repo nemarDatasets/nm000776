@@ -1,6 +1,7 @@
 1.0.23	2026-12-28
   - Rebuilt all 27 SNIRF files value-by-value in w-mode HDF5 with MeasurementDate=1985-01-01 and MeasurementTime=00:00:00 (0 residual dates); pushed updated binaries to S3.
   - Removed code/paper_match/ from README directory layout, updated README date/time neutralization text and layout version reference to 1.0.23, and regenerated regular-Git derivatives/neuralreport.
+  - Removed the two remaining README references to MATCH.md and match.json, which are no longer included (2026-12-28).
 
 1.0.22	2026-12-28
   - Removed dangling sourcedata/ line from README, compacted CHANGES for readability, and locked 27 SNIRF files as mode-120000 git-annex symlinks.
