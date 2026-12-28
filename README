@@ -68,7 +68,7 @@ dataset_description.json (EthicsApprovals) holds two statements, quoted exactly:
 
 ## Conversion
 
-- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 at conversion and later set to 1 January of the recording year (see CHANGES; set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, in v1.0.22–v1.0.23 all 27 SNIRF files were rebuilt value-by-value in w-mode HDF5 with MeasurementDate set to 1985-01-01 and MeasurementTime set to 00:00:00 (0 residual raw-byte dates), and tags outside a technical allow-list (units, manufacturer, model, software version) dropped.
 - Subject labels: the source codes are kept unchanged as BIDS labels (sub-H1 to sub-H20, sub-P1 to sub-P7). No renaming was needed, so no source-to-label mapping file is part of this copy.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 27 of 27 converted files open with mne.io.read_raw_snirf (MNE-Python).
@@ -115,7 +115,7 @@ dataset_description.json (EthicsApprovals) holds two statements, quoted exactly:
 
 ## Directory layout
 
-Every entry below exists in this copy (checked against the tree at version 1.0.21).
+Every entry below exists in this copy (checked against the tree at version 1.0.23).
 
 ```
 .bidsignore                      ignore rule for .nemar/
@@ -126,7 +126,7 @@ Every entry below exists in this copy (checked against the tree at version 1.0.2
 CHANGES                          version history
 LICENSE                          CC-BY-4.0 licence text (official NEMAR text)
 README                           this file
-dataset_description.json         BIDS dataset metadata (Version 1.0.21)
+dataset_description.json         BIDS dataset metadata (Version 1.0.23)
 participants.tsv                 27 rows: participant_id, sex, age
 participants.json                data dictionary for participants.tsv
 task-Motor_events.json           data dictionary for events.tsv (task Motor)
@@ -166,7 +166,6 @@ code/                            conversion, QC, processing and review code and 
     GATE.txt, REVIEW_PASS.txt, VERIFY_OK.txt, conv_conversion_report.json,
     conv_gate_report.json, conv_validator.json, loadcheck.json,
     packets__figshare_31406649.md, verify__figshare_31406649.md
-  paper_match/
     MATCH.md, match.json
   track2/
     wave_dce.json
